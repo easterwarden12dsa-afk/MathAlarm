@@ -2,7 +2,10 @@ name: Math engine tests
 
 on:
   push:
-    branches-ignore: ["ci-logs", "ci-test-logs"]
+    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs"]
+    paths-ignore:
+      - "PushupArena/**"
+      - ".github/workflows/pushup-arena.yml"
   workflow_dispatch: {}
 
 permissions:

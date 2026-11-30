@@ -1,0 +1,89 @@
+name: Build Push-Up Arena
+
+on:
+  push:
+    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs"]
+    paths:
+      - "PushupArena/**"
+      - ".github/workflows/pushup-arena.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: PushupArena
+        run: xcodegen generate
+
+      - name: Build (unsigned)
+        working-directory: PushupArena
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project PushupArena.xcodeproj \
+            -scheme PushupArena \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log
+
+      - name: Package .ipa
+        working-directory: PushupArena
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/PushupArena.app Payload/
+          zip -qry PushupArena.ipa Payload
+          shasum -a 256 PushupArena.ipa | tee ipa-sha256.txt
+          echo "### PushupArena.ipa SHA-256: \`$(cut -d' ' -f1 ipa-sha256.txt)\`" >> "$GITHUB_STEP_SUMMARY"
+
+      # Public download link for iloader / SideStore.
+      - name: Publish the "pushup-arena" release
+        working-directory: PushupArena
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete pushup-arena --yes --cleanup-tag || true
+          gh release create pushup-arena PushupArena.ipa ipa-sha256.txt \
+            --title "Push-Up Arena (latest build)" \
+            --notes "Built from commit ${{ github.sha }} (branch ${GITHUB_REF_NAME}). SHA-256: $(cut -d' ' -f1 ipa-sha256.txt)" \
+            --target "${{ github.sha }}"
+
+      - name: Upload .ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: PushupArena-ipa
+          path: PushupArena/PushupArena.ipa
+          retention-days: 30
+
+      # The build log goes to the ci-pushup-logs branch so it can be read with plain git.
+      - name: Publish build log to ci-pushup-logs branch
+        if: always()
+        run: |
+          touch PushupArena/build.log
+          cp PushupArena/build.log /tmp/build.log
+          grep -nE "error:|warning:|BUILD (SUCCEEDED|FAILED)|\*\* " /tmp/build.log | head -300 > /tmp/summary.txt || true
+          tail -150 /tmp/build.log > /tmp/tail.txt
+          echo "${{ github.sha }} ${{ job.status }}" > /tmp/status.txt
+          git config user.name "ci"
+          git config user.email "ci@users.noreply.github.com"
+          git checkout --orphan ci-pushup-logs
+          git rm -rfq . || true
+          cp /tmp/build.log /tmp/summary.txt /tmp/tail.txt /tmp/status.txt .
+          git add build.log summary.txt tail.txt status.txt
+          git commit -qm "Push-Up Arena build log for ${{ github.sha }}"
+          git push -f origin ci-pushup-logs
