@@ -1,0 +1,400 @@
+40:Test Case '-[MathEngineTests.AsymptoteWholeTests testAsymptoteFamiliesGenerate]' passed (5.614 seconds).
+42:Test Case '-[MathEngineTests.AsymptoteWholeTests testBagrutChangeKinds]' passed (1.682 seconds).
+44:Test Case '-[MathEngineTests.AsymptoteWholeTests testCorrectionsAreFixable]' passed (64.450 seconds).
+46:Test Case '-[MathEngineTests.AsymptoteWholeTests testPerfectDrawingWithAsymptotePasses]' passed (0.067 seconds).
+48:Test Case '-[MathEngineTests.AsymptoteWholeTests testRootsIgnorePoles]' passed (0.002 seconds).
+50:Test Case '-[MathEngineTests.AsymptoteWholeTests testWholeGraph]' passed (0.057 seconds).
+52:Test Case '-[MathEngineTests.AsymptoteWholeTests testWrongWayAtAsymptoteFails]' passed (0.121 seconds).
+53:Test Suite 'AsymptoteWholeTests' passed at 2026-11-30 09:39:57.268.
+54:	 Executed 7 tests, with 0 failures (0 unexpected) in 71.993 (71.996) seconds
+57:Test Case '-[MathEngineTests.ChangeStepsTests testGraphOnlyStepsNeverUseTheFormula]' passed (0.384 seconds).
+59:Test Case '-[MathEngineTests.ChangeStepsTests testShapeModeIsVisual]' passed (0.046 seconds).
+60:Test Suite 'ChangeStepsTests' passed at 2026-11-30 09:39:57.699.
+61:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.430 (0.430) seconds
+64:Test Case '-[MathEngineTests.CheckerTests testBrokenReferenceCannotRejectCorrectAnswer]' passed (0.002 seconds).
+66:Test Case '-[MathEngineTests.CheckerTests testDerivativeOfSinX2]' passed (0.001 seconds).
+68:Test Case '-[MathEngineTests.CheckerTests testDerivativeQuotientExample]' passed (0.001 seconds).
+70:Test Case '-[MathEngineTests.CheckerTests testIntegralLnRule]' passed (0.001 seconds).
+72:Test Case '-[MathEngineTests.CheckerTests testIntegralOfXeX]' passed (0.001 seconds).
+74:Test Case '-[MathEngineTests.CheckerTests testIntegralUndefinedAnswer]' passed (0.001 seconds).
+75:Test Suite 'CheckerTests' passed at 2026-11-30 09:39:57.709.
+76:	 Executed 6 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+79:Test Case '-[MathEngineTests.DifferentiatorTests testEveryFunction]' passed (0.003 seconds).
+81:Test Case '-[MathEngineTests.DifferentiatorTests testRules]' passed (0.001 seconds).
+83:Test Case '-[MathEngineTests.DifferentiatorTests testSimplifyKeepsValue]' passed (0.000 seconds).
+84:Test Suite 'DifferentiatorTests' passed at 2026-11-30 09:39:57.713.
+85:	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+88:Test Case '-[MathEngineTests.EditorM3Tests testDivideGrabsLastTerm]' passed (0.001 seconds).
+90:Test Case '-[MathEngineTests.EditorM3Tests testPlaceCursor]' passed (0.001 seconds).
+91:Test Suite 'EditorM3Tests' passed at 2026-11-30 09:39:57.716.
+92:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+95:Test Case '-[MathEngineTests.EditorTests testBackspaceEntersStructureFirst]' passed (0.001 seconds).
+97:Test Case '-[MathEngineTests.EditorTests testBackspaceUnwrapsStructure]' passed (0.001 seconds).
+99:Test Case '-[MathEngineTests.EditorTests testCursorWalksThroughFraction]' passed (0.000 seconds).
+101:Test Case '-[MathEngineTests.EditorTests testDisplayRoundTrip]' passed (0.001 seconds).
+103:Test Case '-[MathEngineTests.EditorTests testDivideTakesOperandAsNumerator]' passed (0.000 seconds).
+105:Test Case '-[MathEngineTests.EditorTests testEditorIsCodable]' passed (0.001 seconds).
+107:Test Case '-[MathEngineTests.EditorTests testEntryErrors]' passed (0.001 seconds).
+109:Test Case '-[MathEngineTests.EditorTests testExpKeyAndImplicitMultiplication]' passed (0.000 seconds).
+111:Test Case '-[MathEngineTests.EditorTests testFunctionPowerVersusArgumentPower]' passed (0.000 seconds).
+113:Test Case '-[MathEngineTests.EditorTests testParenAndCloseGroup]' passed (0.000 seconds).
+115:Test Case '-[MathEngineTests.EditorTests testTypingAPolynomial]' passed (0.001 seconds).
+117:Test Case '-[MathEngineTests.EditorTests testUnaryMinusAndPrecedence]' passed (0.000 seconds).
+118:Test Suite 'EditorTests' passed at 2026-11-30 09:39:57.725.
+119:	 Executed 12 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+122:Test Case '-[MathEngineTests.GeneratorTests testEveryGeneratedProblemIsSolvableAndRejectsNearMisses]' passed (1.089 seconds).
+124:Test Case '-[MathEngineTests.GeneratorTests testHardDerivativesAreLayered]' passed (0.037 seconds).
+126:Test Case '-[MathEngineTests.GeneratorTests testSameSeedSameProblem]' passed (0.002 seconds).
+127:Test Suite 'GeneratorTests' passed at 2026-11-30 09:39:58.854.
+128:	 Executed 3 tests, with 0 failures (0 unexpected) in 1.128 (1.129) seconds
+131:Test Case '-[MathEngineTests.GraphAlgebraTests testAlgebraFindsEveryRoot]' passed (4.818 seconds).
+133:Test Case '-[MathEngineTests.GraphAlgebraTests testBagrutStepsAreExact]' passed (0.006 seconds).
+135:Test Case '-[MathEngineTests.GraphAlgebraTests testFactoredFormsAreTheDerivatives]' passed (0.974 seconds).
+137:Test Case '-[MathEngineTests.GraphAlgebraTests testQuadraticLabels]' passed (0.001 seconds).
+139:Test Case '-[MathEngineTests.GraphAlgebraTests testReferenceCaseIsSolvedByAlgebra]' passed (0.012 seconds).
+140:Test Suite 'GraphAlgebraTests' passed at 2026-11-30 09:40:04.666.
+141:	 Executed 5 tests, with 0 failures (0 unexpected) in 5.811 (5.812) seconds
+144:Test Case '-[MathEngineTests.GraphStepsTests testEveryProblemHasSteps]' passed (1.241 seconds).
+146:Test Case '-[MathEngineTests.GraphStepsTests testReferenceCaseSteps]' passed (0.007 seconds).
+148:Test Case '-[MathEngineTests.GraphStepsTests testRootsFindsCrossingsAndTouches]' passed (0.004 seconds).
+150:Test Case '-[MathEngineTests.GraphStepsTests testSketchVariety]' passed (0.122 seconds).
+151:Test Suite 'GraphStepsTests' passed at 2026-11-30 09:40:06.041.
+152:	 Executed 4 tests, with 0 failures (0 unexpected) in 1.373 (1.374) seconds
+155:Test Case '-[MathEngineTests.HardIntegralTests testHardHasIntegralTasks]' passed (0.300 seconds).
+156:Test Suite 'HardIntegralTests' passed at 2026-11-30 09:40:06.341.
+157:	 Executed 1 test, with 0 failures (0 unexpected) in 0.300 (0.301) seconds
+160:Test Case '-[MathEngineTests.PasteTests testPastedPiecesParseBack]' passed (0.042 seconds).
+162:Test Case '-[MathEngineTests.PasteTests testPastingASumNextToSomethingAddsBrackets]' passed (0.000 seconds).
+163:Test Suite 'PasteTests' passed at 2026-11-30 09:40:06.385.
+164:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.043 (0.043) seconds
+167:Test Case '-[MathEngineTests.SampleOutputTests testPrintSamples]' passed (0.008 seconds).
+168:Test Suite 'SampleOutputTests' passed at 2026-11-30 09:40:06.393.
+169:	 Executed 1 test, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+172:Test Case '-[MathEngineTests.SingleBracketTests testCloseOnlyWrapsWhatCameBefore]' passed (0.001 seconds).
+174:Test Case '-[MathEngineTests.SingleBracketTests testOpenOnlyWrapsWhatComesAfter]' passed (0.001 seconds).
+175:Test Suite 'SingleBracketTests' passed at 2026-11-30 09:40:06.396.
+176:	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+179:Test Case '-[MathEngineTests.SketchGuideTests testGuideJoinsTheUsersDrawing]' passed (0.013 seconds).
+180:Test Suite 'SketchGuideTests' passed at 2026-11-30 09:40:06.409.
+181:	 Executed 1 test, with 0 failures (0 unexpected) in 0.013 (0.013) seconds
+184:Test Case '-[MathEngineTests.SketchTests testChangeProblemsAreValidAndSolvable]' passed (9.752 seconds).
+186:Test Case '-[MathEngineTests.SketchTests testEachRegionHasItsOwnHint]' passed (0.073 seconds).
+188:Test Case '-[MathEngineTests.SketchTests testEraseBandKeepsOutsideParts]' passed (0.000 seconds).
+190:Test Case '-[MathEngineTests.SketchTests testEraserCutsALongStraightSegment]' passed (0.000 seconds).
+192:Test Case '-[MathEngineTests.SketchTests testEraserCutsOnlyTheMiddle]' passed (0.000 seconds).
+194:Test Case '-[MathEngineTests.SketchTests testEraserLeavesOtherStrokesAlone]' passed (0.000 seconds).
+196:Test Case '-[MathEngineTests.SketchTests testEveryGeneratedProblemWorksInEveryMode]' passed (21.967 seconds).
+198:Test Case '-[MathEngineTests.SketchTests testExactSketchPassesEveryMode]' passed (0.040 seconds).
+200:Test Case '-[MathEngineTests.SketchTests testFlagsTheRightRegion]' passed (0.038 seconds).
+202:Test Case '-[MathEngineTests.SketchTests testHalfDrawnFails]' passed (0.008 seconds).
+204:Test Case '-[MathEngineTests.SketchTests testPrecisionAcceptsCarefulRejectsRough]' passed (0.104 seconds).
+206:Test Case '-[MathEngineTests.SketchTests testProportionsIgnoresVerticalScale]' passed (0.151 seconds).
+208:Test Case '-[MathEngineTests.SketchTests testReferenceCaseShape]' passed (0.000 seconds).
+210:Test Case '-[MathEngineTests.SketchTests testShapeOnlyAcceptsRightStructure]' passed (0.039 seconds).
+212:Test Case '-[MathEngineTests.SketchTests testStandardAcceptsSomewhatRough]' passed (0.006 seconds).
+214:Test Case '-[MathEngineTests.SketchTests testTransformsComputeTheRightGraph]' passed (0.000 seconds).
+216:Test Case '-[MathEngineTests.SketchTests testWrongShapesFailEveryMode]' passed (0.633 seconds).
+217:Test Suite 'SketchTests' passed at 2026-11-30 09:40:39.225.
+218:	 Executed 17 tests, with 0 failures (0 unexpected) in 32.813 (32.817) seconds
+221:SAMPLE integral easy [Basic trig integral] f = -(5*sin(2*x))   ref = (5)/(2)*cos(2*x)
+222:SAMPLE integral easy [Exponential] f = 5*exp(2*x)   ref = (5)/(2)*exp(2*x)
+223:SAMPLE integral easy [Power rule] f = 4*sqrt(x)   ref = (8)/(3)*(x)^((3)/(2))
+224:SAMPLE integral easy [Power rule] f = 6*sqrt(x)   ref = 4*(x)^((3)/(2))
+225:SAMPLE integral medium [Substitution] f = x*exp(3*(x)^(2))   ref = (1)/(6)*exp(3*(x)^(2))
+226:SAMPLE integral medium [Substitution (f′/f)] f = ((6*x + 12))/((((x)^(2) + 4*x) + 8))   ref = 3*ln((((x)^(2) + 4*x) + 8))
+227:SAMPLE integral medium [Integration by parts] f = x*sin(3*x)   ref = (-((1)/(3)*x*cos(3*x)) + (1)/(9)*sin(3*x))
+228:SAMPLE integral medium [Integration by parts] f = x*sin(4*x)   ref = (-((1)/(4)*x*cos(4*x)) + (1)/(16)*sin(4*x))
+229:SAMPLE integral hard [Integration by parts (cyclic)] f = exp(2*x)*sin(x)   ref = exp(2*x)*((2)/(5)*sin(x) - (1)/(5)*cos(x))
+230:SAMPLE integral hard [Trig identities] f = (sin(x))^(2)*(cos(x))^(2)   ref = ((1)/(8)*x - (1)/(32)*sin(4*x))
+231:SAMPLE integral hard [Substitution] f = (x)/(sqrt(((x)^(2) + 6)))   ref = sqrt(((x)^(2) + 6))
+232:SAMPLE integral hard [Substitution] f = (sin(ln(x)))/(x)   ref = -(cos(ln(x)))
+233:SAMPLE integral bagrut [f′/f and power rule] f = ((8*x)/(((x)^(2) + 1)) + (-3)/((x)^(2)))   ref = (4*ln(((x)^(2) + 1)) + 3*(1)/(x))
+234:SAMPLE integral bagrut [Linear inner function] f = ((4)/(sqrt((4*x + 4))) + 2*cos(4*x))   ref = (2*sqrt((4*x + 4)) + (1)/(2)*sin(4*x))
+235:SAMPLE integral bagrut [Standard integrals] f = ((1)/((cos(x))^(2)) - 4*sin(x))   ref = (tan(x) + 4*cos(x))
+236:SAMPLE integral bagrut [Standard integrals] f = ((3)/((cos(x))^(2)) - 3*sin(x))   ref = (3*tan(x) + 3*cos(x))
+237:SAMPLE derivative easy [Chain rule] f = sin((((x)^(2) - 3*x) + 1))   ref = cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+238:SAMPLE derivative easy [Quotient rule] f = (sqrt((((x)^(2))^(2) + 2)))/(((x)^(2) + exp(x)))   ref = (((1)/(2*sqrt((((x)^(2))^(2) + 2)))*2*(x)^(2)*2*x*((x)^(2) + exp(x)) - sqrt((((x)^(2))^(2) + 2))*(2*x + exp(x))))/((((x)^(2) + exp(x)))^(2))
+239:SAMPLE derivative easy [Product + chain rule] f = (x)^(2)*sin(3*x)   ref = (2*x*sin(3*x) + (x)^(2)*3*cos(3*x))
+240:SAMPLE derivative easy [Quotient rule] f = (sin((x)^(2)))/((3 + cos(x)))   ref = ((cos((x)^(2))*2*x*(3 + cos(x)) + sin((x)^(2))*sin(x)))/(((3 + cos(x)))^(2))
+241:SAMPLE derivative medium [Chain rule (two layers)] f = exp(sin((((x)^(2) - 3*x) + 1)))   ref = exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+242:SAMPLE derivative medium [Product + chain rule] f = exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))   ref = (-(exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))) + exp(-(x))*(1)/((((2*(x)^(2) + 5))^(2) + 2))*2*(2*(x)^(2) + 5)*4*x)
+243:SAMPLE derivative medium [Product + chain rule] f = sin(x)*arctan(((x)^(3) - x))   ref = (cos(x)*arctan(((x)^(3) - x)) + sin(x)*(1)/((1 + (((x)^(3) - x))^(2)))*(3*(x)^(2) - 1))
+244:SAMPLE derivative medium [Product + chain rule] f = ((x)^(2) - 2)*arctan(((x)^(3) - 3*x))   ref = (2*x*arctan(((x)^(3) - 3*x)) + ((x)^(2) - 2)*(1)/((1 + (((x)^(3) - 3*x))^(2)))*(3*(x)^(2) - 3))
+245:SAMPLE derivative hard [Quotient + nested chain rule] f = (exp(sin((((x)^(2) - 3*x) + 1))))/((exp(x) + 1))   ref = ((exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)*(exp(x) + 1) - exp(sin((((x)^(2) - 3*x) + 1)))*exp(x)))/(((exp(x) + 1))^(2))
+246:SAMPLE derivative hard [Product + nested chain rule] f = ln(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*sqrt(((((x)^(2) + 1))^(2) + 2))   ref = ((1)/(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*2*ln(((((x)^(3) - x))^(2) + 3))*(1)/(((((x)^(3) - x))^(2) + 3))*2*((x)^(3) - x)*(3*(x)^(2) - 1)*sqrt(((((x)^(2) + 1))^(2) + 2)) + ln(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*(1)/(2*sqrt(((((x)^(2) + 1))^(2) + 2)))*2*((x)^(2) + 1)*2*x)
+247:SAMPLE derivative hard [Product + nested chain rule] f = arctan(sin((((x)^(2) - 3*x) + 2)))*arctan((x)^(2))   ref = ((1)/((1 + (sin((((x)^(2) - 3*x) + 2)))^(2)))*cos((((x)^(2) - 3*x) + 2))*(2*x - 3)*arctan((x)^(2)) + arctan(sin((((x)^(2) - 3*x) + 2)))*(1)/((1 + ((x)^(2))^(2)))*2*x)
+248:SAMPLE derivative hard [Product + nested chain rule] f = arctan(ln(((exp(x))^(2) + 3)))*cos((x)^(2))   ref = ((1)/((1 + (ln(((exp(x))^(2) + 3)))^(2)))*(1)/(((exp(x))^(2) + 3))*2*exp(x)*exp(x)*cos((x)^(2)) - arctan(ln(((exp(x))^(2) + 3)))*sin((x)^(2))*2*x)
+249:SAMPLE derivative bagrut [Chain rule (two layers)] f = exp(sin((((x)^(2) - 3*x) + 1)))   ref = exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+250:SAMPLE derivative bagrut [Product + chain rule] f = exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))   ref = (-(exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))) + exp(-(x))*(1)/((((2*(x)^(2) + 5))^(2) + 2))*2*(2*(x)^(2) + 5)*4*x)
+251:SAMPLE derivative bagrut [Product + chain rule] f = sin(x)*sin(((x)^(3) - x))   ref = (cos(x)*sin(((x)^(3) - x)) + sin(x)*cos(((x)^(3) - x))*(3*(x)^(2) - 1))
+252:SAMPLE derivative bagrut [Product + chain rule] f = ((x)^(2) - 2)*sin(((x)^(3) - 3*x))   ref = (2*x*sin(((x)^(3) - 3*x)) + ((x)^(2) - 2)*cos(((x)^(3) - 3*x))*(3*(x)^(2) - 3))
+253:SAMPLE ===== reference
+254:SAMPLE [heading] The function
+255:SAMPLE   {f(x) = (sin(x))^(2)*cos(2*x)}
+256:SAMPLE on the interval −π/4 ≤ x ≤ π/4.
+257:SAMPLE [heading] Step 1 · Domain
+258:SAMPLE f is defined for every x.
+259:SAMPLE On −π/4 ≤ x ≤ π/4 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+260:SAMPLE [heading] Step 2 · Intercepts with the axes
+261:SAMPLE [subheading] y-axis (x = 0)
+262:SAMPLE   f(0) = 0  →  the point (0, 0)
+263:SAMPLE [subheading] x-axis: solve f(x) = 0
+264:SAMPLE   A product is 0 exactly when one of its factors is 0:
+265:SAMPLE   • sin²x = 0
+266:SAMPLE     sin x = 0
+267:SAMPLE       ⇒ x = πn
+268:SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+269:SAMPLE   • cos 2x = 0
+270:SAMPLE     cos(2x) = 0
+271:SAMPLE       ⇒ 2x = π/2 + πn
+272:SAMPLE       None of these lie inside the interval.
+273:SAMPLE   [result] On −π/4 < x < π/4:  x = 0
+274:SAMPLE [heading] Step 3 · Extreme points
+275:SAMPLE [subheading] The derivative
+276:SAMPLE   Differentiate and factor:  {f′(x) = 2*sin(x)*cos(3*x)}
+277:SAMPLE [subheading] Solve f′(x) = 0
+278:SAMPLE   Product and chain rule: f′(x) = 2 sin x cos x·cos 2x − 2sin²x·sin 2x = 2 sin x·(cos x cos 2x − sin x sin 2x) = 2 sin x·cos 3x  (cos(A + B) = cos A cos B − sin A sin B)
+279:SAMPLE   A product is 0 exactly when one of its factors is 0:
+280:SAMPLE   • sin x = 0
+281:SAMPLE     sin x = 0
+282:SAMPLE       ⇒ x = πn
+283:SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+284:SAMPLE   • cos 3x = 0
+285:SAMPLE     cos(3x) = 0
+286:SAMPLE       ⇒ 3x = π/2 + πn
+287:SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = −π/6,  x = π/6
+288:SAMPLE   [result] On −π/4 < x < π/4:  x = −π/6,  x = 0,  x = π/6
+289:SAMPLE [subheading] Sign of f′ — the proof
+290:SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+291:SAMPLE   −π/4 < x < −π/6:   f′(−0.7) ≈ 0.65 > 0   ↗ increasing
+292:SAMPLE   −π/6 < x < 0:   f′(−π/12) ≈ −0.366 < 0   ↘ decreasing
+293:SAMPLE   0 < x < π/6:   f′(π/12) ≈ 0.366 > 0   ↗ increasing
+294:SAMPLE   π/6 < x < π/4:   f′(0.7) ≈ −0.65 < 0   ↘ decreasing
+295:SAMPLE [subheading] Conclusion
+296:SAMPLE   [result] x = −π/6: f′ changes from + to −  ⇒  maximum at (−π/6, 0.125).
+297:SAMPLE     Check: f″(−π/6) = −3 < 0 (∩) ✓
+298:SAMPLE   [result] x = 0: f′ changes from − to +  ⇒  minimum at (0, 0).
+299:SAMPLE     Check: f″(0) = 2 > 0 (∪) ✓
+300:SAMPLE   [result] x = π/6: f′ changes from + to −  ⇒  maximum at (π/6, 0.125).
+301:SAMPLE     Check: f″(π/6) = −3 < 0 (∩) ✓
+302:SAMPLE   End points: (−π/4, 0) is an end minimum (the graph rises from it), (π/4, 0) is an end minimum.
+303:SAMPLE [heading] Step 4 · Inflection points
+304:SAMPLE [subheading] The second derivative
+305:SAMPLE   Differentiate f′ again:  {f″(x) = (((2*cos(x)*cos(x) - 2*sin(x)*sin(x))*cos(2*x) - 2*sin(x)*cos(x)*2*sin(2*x)) - (2*sin(x)*cos(x)*2*sin(2*x) + (sin(x))^(2)*4*cos(2*x)))}
+306:SAMPLE [subheading] Solve f″(x) = 0
+307:SAMPLE   This equation can't be solved exactly by hand. f″(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+308:SAMPLE     x ≈ −0.284:  f″(x) is negative just before and positive just after
+309:SAMPLE     x ≈ 0.284:  f″(x) is positive just before and negative just after
+310:SAMPLE [subheading] Sign of f″
+311:SAMPLE   −π/4 < x < −0.284:   f″(−π/6) = −3 < 0   ∩ bends down
+312:SAMPLE   −0.284 < x < 0.284:   f″(0) = 2 > 0   ∪ bends up
+313:SAMPLE   0.284 < x < π/4:   f″(π/6) = −3 < 0   ∩ bends down
+314:SAMPLE [subheading] Conclusion
+315:SAMPLE   [result] x ≈ −0.284: f″ changes sign  ⇒  inflection point (−0.284, 0.0662).
+316:SAMPLE   [result] x ≈ 0.284: f″ changes sign  ⇒  inflection point (0.284, 0.0662).
+317:SAMPLE [heading] Step 5 · Draw it
+318:SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+319:SAMPLE   (−π/4, 0)  — start
+320:SAMPLE   (−π/6, 0.125)  — maximum
+321:SAMPLE   (−0.284, 0.0662)  — inflection
+322:SAMPLE   (0, 0)  — on the x-axis, minimum
+323:SAMPLE   (0.284, 0.0662)  — inflection
+324:SAMPLE   (π/6, 0.125)  — maximum
+325:SAMPLE   (π/4, 0)  — end
+326:SAMPLE ===== x² − 3 ln x
+327:SAMPLE [heading] The function
+328:SAMPLE   {f(x) = ((x)^(2) - 3*ln(x))}
+329:SAMPLE on the interval 0.2 ≤ x ≤ 3.1.
+330:SAMPLE [heading] Step 1 · Domain
+331:SAMPLE ln needs a positive argument.
+332:SAMPLE On 0.2 ≤ x ≤ 3.1 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+333:SAMPLE [heading] Step 2 · Intercepts with the axes
+334:SAMPLE [subheading] x-axis: solve f(x) = 0
+335:SAMPLE   This equation can't be solved exactly by hand. f(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+336:SAMPLE     f(x) doesn't change sign on the interval, so it has no solution here.
+337:SAMPLE [heading] Step 3 · Extreme points
+338:SAMPLE [subheading] The derivative
+339:SAMPLE   Differentiate and factor:  {f′(x) = ((2*(x)^(2) - 3))/(x)}
+340:SAMPLE [subheading] Solve f′(x) = 0
+341:SAMPLE   A fraction is 0 when its numerator is 0. The denominator x is positive (ln x needs x > 0), so solve 2x² − 3 = 0:
+342:SAMPLE   2x² − 3 = 0:  Δ = b² − 4ac = 0² − 4·2·(−3) = 24
+343:SAMPLE     x = (−b ± √Δ)/(2a) = (0 ± √24)/4  ⇒  x = √6/2 (≈ 1.22)  or  x = −√6/2 (≈ −1.22)
+344:SAMPLE   [result] On 0.2 < x < 3.1:  x = √6/2
+345:SAMPLE [subheading] Sign of f′ — the proof
+346:SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+347:SAMPLE   0.2 < x < √6/2:   f′(1) = −1 < 0   ↘ decreasing
+348:SAMPLE   √6/2 < x < 3.1:   f′(2) ≈ 2.5 > 0   ↗ increasing
+349:SAMPLE [subheading] Conclusion
+350:SAMPLE   [result] x = √6/2: f′ changes from − to +  ⇒  minimum at (√6/2, 0.892).
+351:SAMPLE     Check: f″(√6/2) = 4 > 0 (∪) ✓
+352:SAMPLE   End points: (0.2, 4.87) is an end maximum (the graph falls from it), (3.1, 6.22) is an end maximum.
+353:SAMPLE [heading] Step 4 · Inflection points
+354:SAMPLE [subheading] The second derivative
+355:SAMPLE   Differentiate f′ again:  {f″(x) = (2 + (3)/((x)^(2)))}
+356:SAMPLE [subheading] Solve f″(x) = 0
+357:SAMPLE   f″(x) = 2 + 3/x² = 0 has no solution: it is always positive.
+358:SAMPLE   [result] No solutions on 0.2 < x < 3.1.
+359:SAMPLE [subheading] Sign of f″
+360:SAMPLE   0.2 < x < 3.1:   f″(2) ≈ 2.75 > 0   ∪ bends up
+361:SAMPLE [subheading] Conclusion
+362:SAMPLE   [result] No inflection points: f bends up (∪) everywhere.
+363:SAMPLE [heading] Step 5 · Draw it
+364:SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+365:SAMPLE   (0.2, 4.87)  — start
+366:SAMPLE   (√6/2, 0.892)  — minimum
+367:SAMPLE   (3.1, 6.22)  — end
+368:SAMPLE ===== hard (sin(x))^(2)*cos(3*x)
+369:SAMPLE [heading] The function
+370:SAMPLE   {f(x) = (sin(x))^(2)*cos(3*x)}
+371:SAMPLE on the interval −π/6 ≤ x ≤ π/6.
+372:SAMPLE [heading] Step 1 · Domain
+373:SAMPLE f is defined for every x.
+374:SAMPLE On −π/6 ≤ x ≤ π/6 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+375:SAMPLE [heading] Step 2 · Intercepts with the axes
+376:SAMPLE [subheading] y-axis (x = 0)
+377:SAMPLE   f(0) = 0  →  the point (0, 0)
+378:SAMPLE [subheading] x-axis: solve f(x) = 0
+379:SAMPLE   A product is 0 exactly when one of its factors is 0:
+380:SAMPLE   • sin²x = 0
+381:SAMPLE     sin x = 0
+382:SAMPLE       ⇒ x = πn
+383:SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+384:SAMPLE   • cos 3x = 0
+385:SAMPLE     cos(3x) = 0
+386:SAMPLE       ⇒ 3x = π/2 + πn
+387:SAMPLE       None of these lie inside the interval.
+388:SAMPLE   [result] On −π/6 < x < π/6:  x = 0
+389:SAMPLE [heading] Step 3 · Extreme points
+390:SAMPLE [subheading] The derivative
+391:SAMPLE   Differentiate and factor:  {f′(x) = sin(x)*(2*cos(x)*cos(3*x) - 3*sin(x)*sin(3*x))}
+392:SAMPLE [subheading] Solve f′(x) = 0
+393:SAMPLE   A product is 0 exactly when one of its factors is 0:
+394:SAMPLE   • sin x = 0
+395:SAMPLE     sin x = 0
+396:SAMPLE       ⇒ x = πn
+397:SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+398:SAMPLE   • 2cos x cos 3x − 3 sin x sin 3x = 0
+399:SAMPLE       x ≈ −0.355:  2cos x cos 3x − 3 sin x sin 3x is negative just before and positive just after
+400:SAMPLE       x ≈ 0.355:  2cos x cos 3x − 3 sin x sin 3x is positive just before and negative just after
+401:SAMPLE   [result] On −π/6 < x < π/6:  x ≈ −0.355,  x = 0,  x ≈ 0.355
+402:SAMPLE [subheading] Sign of f′ — the proof
+403:SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+404:SAMPLE   −π/6 < x < −0.355:   f′(−0.4) ≈ 0.164 > 0   ↗ increasing
+405:SAMPLE   −0.355 < x < 0:   f′(−π/12) ≈ −0.211 < 0   ↘ decreasing
+406:SAMPLE   0 < x < 0.355:   f′(π/12) ≈ 0.211 > 0   ↗ increasing
+407:SAMPLE   0.355 < x < π/6:   f′(0.4) ≈ −0.164 < 0   ↘ decreasing
+408:SAMPLE [subheading] Conclusion
+409:SAMPLE   [result] x ≈ −0.355: f′ changes from + to −  ⇒  maximum at (−0.355, 0.0585).
+410:SAMPLE     Check: f″(−0.355) ≈ −3.21 < 0 (∩) ✓
+411:SAMPLE   [result] x = 0: f′ changes from − to +  ⇒  minimum at (0, 0).
+412:SAMPLE     Check: f″(0) = 2 > 0 (∪) ✓
+413:SAMPLE   [result] x ≈ 0.355: f′ changes from + to −  ⇒  maximum at (0.355, 0.0585).
+414:SAMPLE     Check: f″(0.355) ≈ −3.21 < 0 (∩) ✓
+415:SAMPLE   End points: (−π/6, 0) is an end minimum (the graph rises from it), (π/6, 0) is an end minimum.
+416:SAMPLE [heading] Step 4 · Inflection points
+417:SAMPLE [subheading] The second derivative
+418:SAMPLE   Differentiate f′ again:  {f″(x) = (((2*cos(x)*cos(x) - 2*sin(x)*sin(x))*cos(3*x) - 2*sin(x)*cos(x)*3*sin(3*x)) - (2*sin(x)*cos(x)*3*sin(3*x) + (sin(x))^(2)*9*cos(3*x)))}
+419:SAMPLE [subheading] Solve f″(x) = 0
+420:SAMPLE   This equation can't be solved exactly by hand. f″(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+421:SAMPLE     x ≈ −0.195:  f″(x) is negative just before and positive just after
+422:SAMPLE     x ≈ 0.195:  f″(x) is positive just before and negative just after
+423:SAMPLE [subheading] Sign of f″
+424:SAMPLE   −π/6 < x < −0.195:   f″(−π/12) ≈ −1.32 < 0   ∩ bends down
+425:SAMPLE   −0.195 < x < 0.195:   f″(0) = 2 > 0   ∪ bends up
+426:SAMPLE   0.195 < x < π/6:   f″(π/12) ≈ −1.32 < 0   ∩ bends down
+427:SAMPLE [subheading] Conclusion
+428:SAMPLE   [result] x ≈ −0.195: f″ changes sign  ⇒  inflection point (−0.195, 0.0313).
+429:SAMPLE   [result] x ≈ 0.195: f″ changes sign  ⇒  inflection point (0.195, 0.0313).
+430:SAMPLE [heading] Step 5 · Draw it
+431:SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+432:SAMPLE   (−π/6, 0)  — start
+433:SAMPLE   (−0.355, 0.0585)  — maximum
+434:SAMPLE   (−0.195, 0.0313)  — inflection
+435:SAMPLE   (0, 0)  — on the x-axis, minimum
+436:SAMPLE   (0.195, 0.0313)  — inflection
+437:SAMPLE   (0.355, 0.0585)  — maximum
+438:SAMPLE   (π/6, 0)  — end
+439:SAMPLE ===== oblique (((x)^(2) + 5))/((x + 2))
+440:SAMPLE [heading] The function
+441:SAMPLE   {f(x) = (((x)^(2) + 5))/((x + 2))}
+442:SAMPLE Draw the whole graph — every x where it is defined.
+443:SAMPLE [heading] Step 1 · Domain and asymptotes
+444:SAMPLE a denominator must not be 0.  So x ≠ −2.
+445:SAMPLE [subheading] Vertical asymptotes
+446:SAMPLE   x = −2 is not in the domain, and next to it |f(x)| grows without bound — a vertical asymptote.
+447:SAMPLE     [result] x → −2⁻:  f(x) → −∞;    x → −2⁺:  f(x) → +∞
+448:SAMPLE [subheading] Behaviour at the ends of the domain
+449:SAMPLE   Divide: (x² + 5)/(x + 2) = x − 2 + 9/(x + 2). The last part → 0 as x → ±∞, so the graph approaches the line y = x − 2 — an oblique asymptote.
+450:SAMPLE [heading] Step 2 · Intercepts with the axes
+451:SAMPLE [subheading] y-axis (x = 0)
+452:SAMPLE   f(0) = 2.5  →  the point (0, 2.5)
+453:SAMPLE [subheading] x-axis: solve f(x) = 0
+454:SAMPLE   A fraction is 0 when its numerator is 0. The denominator x + 2 is not 0 in the domain, so solve x² + 5 = 0:
+455:SAMPLE   x² + 5 = 0:  Δ = b² − 4ac = 0² − 4·1·5 = −20
+456:SAMPLE     Δ < 0, so there are no real solutions.
+457:SAMPLE   [result] No solutions on its domain.
+458:SAMPLE [heading] Step 3 · Extreme points
+459:SAMPLE [subheading] The derivative
+460:SAMPLE   Differentiate and factor:  {f′(x) = ((((x)^(2) + 4*x) - 5))/(((x + 2))^(2))}
+461:SAMPLE [subheading] Solve f′(x) = 0
+462:SAMPLE   Quotient rule: f′(x) = [2x(x + 2) − (x² + 5)]/(x + 2)² = (x² + 4x − 5)/(x + 2)²
+463:SAMPLE   A fraction is 0 when its numerator is 0. The denominator (x + 2)² is positive wherever f is defined, so solve x² + 4x − 5 = 0:
+464:SAMPLE   x² + 4x − 5 = 0:  Δ = b² − 4ac = 4² − 4·1·(−5) = 36
+465:SAMPLE     x = (−b ± √Δ)/(2a) = (−4 ± √36)/2  ⇒  x = 1  or  x = −5
+466:SAMPLE   [result] On its domain:  x = −5,  x = 1
+467:SAMPLE [subheading] Sign of f′ — the proof
+468:SAMPLE   f′ can only change sign where it is 0 or undefined (at the asymptotes), so one test point in each part decides the sign there:
+469:SAMPLE   −∞ < x < −5:   f′(−7) ≈ 0.64 > 0   ↗ increasing
+470:SAMPLE   −5 < x < −2:   f′(−4) ≈ −1.25 < 0   ↘ decreasing
+471:SAMPLE   −2 < x < 1:   f′(−1) = −8 < 0   ↘ decreasing
+472:SAMPLE   1 < x < ∞:   f′(3) ≈ 0.64 > 0   ↗ increasing
+473:SAMPLE [subheading] Conclusion
+474:SAMPLE   [result] x = −5: f′ changes from + to −  ⇒  maximum at (−5, −10).
+475:SAMPLE     Check: f″(−5) ≈ −0.667 < 0 (∩) ✓
+476:SAMPLE   [result] x = 1: f′ changes from − to +  ⇒  minimum at (1, 2).
+477:SAMPLE     Check: f″(1) ≈ 0.667 > 0 (∪) ✓
+478:SAMPLE [heading] Step 4 · Inflection points
+479:SAMPLE [subheading] The second derivative
+480:SAMPLE   Differentiate f′ again:  {f″(x) = (18)/(((x + 2))^(3))}
+481:SAMPLE [subheading] Solve f″(x) = 0
+482:SAMPLE   f″(x) = 18/(x + 2)³ = 0 has no solution: the top is never 0.
+483:SAMPLE   [result] No solutions on its domain.
+484:SAMPLE [subheading] Sign of f″
+485:SAMPLE   −∞ < x < −2:   f″(−6) ≈ −0.281 < 0   ∩ bends down
+486:SAMPLE   −2 < x < ∞:   f″(2) ≈ 0.281 > 0   ∪ bends up
+487:SAMPLE [subheading] Conclusion
+488:SAMPLE   [result] No inflection points: the bending only changes across an asymptote, which isn't part of the graph.
+489:SAMPLE [heading] Step 5 · Draw it
+490:SAMPLE First draw the asymptotes as dashed lines; the graph gets closer and closer to them without touching.
+491:SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+492:SAMPLE   (−5, −10)  — maximum
+493:SAMPLE   x = −2:  vertical asymptote x = −2: −∞ on the left, +∞ on the right
+494:SAMPLE   (1, 2)  — minimum
+495:SAMPLE   both ends: close to the oblique asymptote y = x − 2
+496:SAMPLE ===== bagrut 3*(exp(x))/((x - 2))
+497:SAMPLE [heading] The function
+498:SAMPLE   {f(x) = 3*(exp(x))/((x - 2))}
+499:SAMPLE on the interval −2 ≤ x ≤ 4.5.
+500:SAMPLE [heading] Step 1 · Domain and asymptotes
+501:SAMPLE a denominator must not be 0.  So x ≠ 2.
+502:SAMPLE [subheading] Vertical asymptotes
+503:SAMPLE   x = 2 is not in the domain, and next to it |f(x)| grows without bound — a vertical asymptote.
+504:SAMPLE     [result] x → 2⁻:  f(x) → −∞;    x → 2⁺:  f(x) → +∞
+505:SAMPLE [heading] Step 2 · Intercepts with the axes
+506:SAMPLE [subheading] y-axis (x = 0)
+507:SAMPLE   f(0) = −1.5  →  the point (0, −1.5)
+508:SAMPLE [subheading] x-axis: solve f(x) = 0
+509:SAMPLE   (The factor 3 in front doesn't change where f is 0.)
+510:SAMPLE   eˣ/(x − 2) = 0 has no solution: the top eˣ is never 0.
+511:SAMPLE   [result] No solutions on −2 < x < 4.5.
+512:SAMPLE [heading] Step 3 · Extreme points
+513:SAMPLE [subheading] The derivative
+514:SAMPLE   Differentiate and factor:  {f′(x) = 3*(exp(x)*(x - 3))/(((x - 2))^(2))}
+515:SAMPLE [subheading] Solve f′(x) = 0
+516:SAMPLE   (The factor 3 in front doesn't change where f′ is 0.)
+517:SAMPLE   Quotient rule: f′(x) = [eˣ(x − 2) − eˣ]/(x − 2)² = eˣ(x − 3)/(x − 2)². The denominator is positive in the domain:
+518:SAMPLE   A product is 0 exactly when one of its factors is 0:
+519:SAMPLE   • eˣ = 0
+520:SAMPLE     eˣ = 0 has no solution: an exponential is always positive.
+521:SAMPLE   • x − 3 = 0
+522:SAMPLE     x − 3 = 0  ⇒  x = 3

@@ -1,0 +1,855 @@
+Building for debugging...
+[0/7] Write sources
+[0/7] /Users/runner/work/MathAlarm/MathAlarm/Packages/MathEngine/.build/arm64-apple-macosx/debug/MathEnginePackageTests.derived/runner.swift
+[2/7] Write sources
+[4/7] Write swift-version-7974D3F7F03D5E95.txt
+[6/18] Emitting module MathEngine
+[7/23] Compiling MathEngine Checker.swift
+[8/23] Compiling MathEngine DerivativeGenerator.swift
+[9/23] Compiling MathEngine Differentiate.swift
+[10/23] Compiling MathEngine EditorModel.swift
+[11/23] Compiling MathEngine Evaluate.swift
+[12/23] Compiling MathEngine Problem.swift
+[13/23] Compiling MathEngine Random.swift
+[14/23] Compiling MathEngine RowParser.swift
+[15/23] Compiling MathEngine Sketch.swift
+[16/23] Compiling MathEngine SolutionSteps.swift
+[17/23] Compiling MathEngine Expr.swift
+[18/23] Compiling MathEngine ExprDisplay.swift
+[19/23] Compiling MathEngine GraphAlgebra.swift
+[20/23] Compiling MathEngine GraphSteps.swift
+[21/23] Compiling MathEngine IntegralGenerator.swift
+[22/30] Emitting module MathEngineTests
+[23/30] Compiling MathEngineTests AsymptoteWholeTests.swift
+[24/30] Compiling MathEngineTests CheckerTests.swift
+[25/30] Compiling MathEngineTests DifferentiatorTests.swift
+[26/30] Compiling MathEngineTests EditorTests.swift
+[27/30] Compiling MathEngineTests GeneratorTests.swift
+[28/30] Compiling MathEngineTests GraphAlgebraTests.swift
+[29/32] Compiling MathEngineTests SketchTests.swift
+[30/32] Compiling MathEngineTests StepsTests.swift
+[31/34] Emitting module MathEnginePackageTests
+[32/34] Compiling MathEnginePackageTests runner.swift
+[32/34] Write Objects.LinkFileList
+[33/34] Linking MathEnginePackageTests
+Build complete! (60.21s)
+Test Suite 'All tests' started at 2026-11-30 09:38:45.266.
+Test Suite 'MathEnginePackageTests.xctest' started at 2026-11-30 09:38:45.272.
+Test Suite 'AsymptoteWholeTests' started at 2026-11-30 09:38:45.272.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testAsymptoteFamiliesGenerate]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testAsymptoteFamiliesGenerate]' passed (5.614 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testBagrutChangeKinds]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testBagrutChangeKinds]' passed (1.682 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testCorrectionsAreFixable]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testCorrectionsAreFixable]' passed (64.450 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testPerfectDrawingWithAsymptotePasses]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testPerfectDrawingWithAsymptotePasses]' passed (0.067 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testRootsIgnorePoles]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testRootsIgnorePoles]' passed (0.002 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testWholeGraph]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testWholeGraph]' passed (0.057 seconds).
+Test Case '-[MathEngineTests.AsymptoteWholeTests testWrongWayAtAsymptoteFails]' started.
+Test Case '-[MathEngineTests.AsymptoteWholeTests testWrongWayAtAsymptoteFails]' passed (0.121 seconds).
+Test Suite 'AsymptoteWholeTests' passed at 2026-11-30 09:39:57.268.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 71.993 (71.996) seconds
+Test Suite 'ChangeStepsTests' started at 2026-11-30 09:39:57.269.
+Test Case '-[MathEngineTests.ChangeStepsTests testGraphOnlyStepsNeverUseTheFormula]' started.
+Test Case '-[MathEngineTests.ChangeStepsTests testGraphOnlyStepsNeverUseTheFormula]' passed (0.384 seconds).
+Test Case '-[MathEngineTests.ChangeStepsTests testShapeModeIsVisual]' started.
+Test Case '-[MathEngineTests.ChangeStepsTests testShapeModeIsVisual]' passed (0.046 seconds).
+Test Suite 'ChangeStepsTests' passed at 2026-11-30 09:39:57.699.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.430 (0.430) seconds
+Test Suite 'CheckerTests' started at 2026-11-30 09:39:57.699.
+Test Case '-[MathEngineTests.CheckerTests testBrokenReferenceCannotRejectCorrectAnswer]' started.
+Test Case '-[MathEngineTests.CheckerTests testBrokenReferenceCannotRejectCorrectAnswer]' passed (0.002 seconds).
+Test Case '-[MathEngineTests.CheckerTests testDerivativeOfSinX2]' started.
+Test Case '-[MathEngineTests.CheckerTests testDerivativeOfSinX2]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.CheckerTests testDerivativeQuotientExample]' started.
+Test Case '-[MathEngineTests.CheckerTests testDerivativeQuotientExample]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.CheckerTests testIntegralLnRule]' started.
+Test Case '-[MathEngineTests.CheckerTests testIntegralLnRule]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.CheckerTests testIntegralOfXeX]' started.
+Test Case '-[MathEngineTests.CheckerTests testIntegralOfXeX]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.CheckerTests testIntegralUndefinedAnswer]' started.
+Test Case '-[MathEngineTests.CheckerTests testIntegralUndefinedAnswer]' passed (0.001 seconds).
+Test Suite 'CheckerTests' passed at 2026-11-30 09:39:57.709.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.008 (0.010) seconds
+Test Suite 'DifferentiatorTests' started at 2026-11-30 09:39:57.709.
+Test Case '-[MathEngineTests.DifferentiatorTests testEveryFunction]' started.
+Test Case '-[MathEngineTests.DifferentiatorTests testEveryFunction]' passed (0.003 seconds).
+Test Case '-[MathEngineTests.DifferentiatorTests testRules]' started.
+Test Case '-[MathEngineTests.DifferentiatorTests testRules]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.DifferentiatorTests testSimplifyKeepsValue]' started.
+Test Case '-[MathEngineTests.DifferentiatorTests testSimplifyKeepsValue]' passed (0.000 seconds).
+Test Suite 'DifferentiatorTests' passed at 2026-11-30 09:39:57.713.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.004 (0.005) seconds
+Test Suite 'EditorM3Tests' started at 2026-11-30 09:39:57.713.
+Test Case '-[MathEngineTests.EditorM3Tests testDivideGrabsLastTerm]' started.
+Test Case '-[MathEngineTests.EditorM3Tests testDivideGrabsLastTerm]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorM3Tests testPlaceCursor]' started.
+Test Case '-[MathEngineTests.EditorM3Tests testPlaceCursor]' passed (0.001 seconds).
+Test Suite 'EditorM3Tests' passed at 2026-11-30 09:39:57.716.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'EditorTests' started at 2026-11-30 09:39:57.716.
+Test Case '-[MathEngineTests.EditorTests testBackspaceEntersStructureFirst]' started.
+Test Case '-[MathEngineTests.EditorTests testBackspaceEntersStructureFirst]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testBackspaceUnwrapsStructure]' started.
+Test Case '-[MathEngineTests.EditorTests testBackspaceUnwrapsStructure]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testCursorWalksThroughFraction]' started.
+Test Case '-[MathEngineTests.EditorTests testCursorWalksThroughFraction]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.EditorTests testDisplayRoundTrip]' started.
+Test Case '-[MathEngineTests.EditorTests testDisplayRoundTrip]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testDivideTakesOperandAsNumerator]' started.
+Test Case '-[MathEngineTests.EditorTests testDivideTakesOperandAsNumerator]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.EditorTests testEditorIsCodable]' started.
+Test Case '-[MathEngineTests.EditorTests testEditorIsCodable]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testEntryErrors]' started.
+Test Case '-[MathEngineTests.EditorTests testEntryErrors]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testExpKeyAndImplicitMultiplication]' started.
+Test Case '-[MathEngineTests.EditorTests testExpKeyAndImplicitMultiplication]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.EditorTests testFunctionPowerVersusArgumentPower]' started.
+Test Case '-[MathEngineTests.EditorTests testFunctionPowerVersusArgumentPower]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.EditorTests testParenAndCloseGroup]' started.
+Test Case '-[MathEngineTests.EditorTests testParenAndCloseGroup]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.EditorTests testTypingAPolynomial]' started.
+Test Case '-[MathEngineTests.EditorTests testTypingAPolynomial]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.EditorTests testUnaryMinusAndPrecedence]' started.
+Test Case '-[MathEngineTests.EditorTests testUnaryMinusAndPrecedence]' passed (0.000 seconds).
+Test Suite 'EditorTests' passed at 2026-11-30 09:39:57.725.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.007 (0.009) seconds
+Test Suite 'GeneratorTests' started at 2026-11-30 09:39:57.725.
+Test Case '-[MathEngineTests.GeneratorTests testEveryGeneratedProblemIsSolvableAndRejectsNearMisses]' started.
+Test Case '-[MathEngineTests.GeneratorTests testEveryGeneratedProblemIsSolvableAndRejectsNearMisses]' passed (1.089 seconds).
+Test Case '-[MathEngineTests.GeneratorTests testHardDerivativesAreLayered]' started.
+Test Case '-[MathEngineTests.GeneratorTests testHardDerivativesAreLayered]' passed (0.037 seconds).
+Test Case '-[MathEngineTests.GeneratorTests testSameSeedSameProblem]' started.
+Test Case '-[MathEngineTests.GeneratorTests testSameSeedSameProblem]' passed (0.002 seconds).
+Test Suite 'GeneratorTests' passed at 2026-11-30 09:39:58.854.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 1.128 (1.129) seconds
+Test Suite 'GraphAlgebraTests' started at 2026-11-30 09:39:58.854.
+Test Case '-[MathEngineTests.GraphAlgebraTests testAlgebraFindsEveryRoot]' started.
+Test Case '-[MathEngineTests.GraphAlgebraTests testAlgebraFindsEveryRoot]' passed (4.818 seconds).
+Test Case '-[MathEngineTests.GraphAlgebraTests testBagrutStepsAreExact]' started.
+Test Case '-[MathEngineTests.GraphAlgebraTests testBagrutStepsAreExact]' passed (0.006 seconds).
+Test Case '-[MathEngineTests.GraphAlgebraTests testFactoredFormsAreTheDerivatives]' started.
+Test Case '-[MathEngineTests.GraphAlgebraTests testFactoredFormsAreTheDerivatives]' passed (0.974 seconds).
+Test Case '-[MathEngineTests.GraphAlgebraTests testQuadraticLabels]' started.
+Test Case '-[MathEngineTests.GraphAlgebraTests testQuadraticLabels]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.GraphAlgebraTests testReferenceCaseIsSolvedByAlgebra]' started.
+Test Case '-[MathEngineTests.GraphAlgebraTests testReferenceCaseIsSolvedByAlgebra]' passed (0.012 seconds).
+Test Suite 'GraphAlgebraTests' passed at 2026-11-30 09:40:04.666.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 5.811 (5.812) seconds
+Test Suite 'GraphStepsTests' started at 2026-11-30 09:40:04.666.
+Test Case '-[MathEngineTests.GraphStepsTests testEveryProblemHasSteps]' started.
+Test Case '-[MathEngineTests.GraphStepsTests testEveryProblemHasSteps]' passed (1.241 seconds).
+Test Case '-[MathEngineTests.GraphStepsTests testReferenceCaseSteps]' started.
+Test Case '-[MathEngineTests.GraphStepsTests testReferenceCaseSteps]' passed (0.007 seconds).
+Test Case '-[MathEngineTests.GraphStepsTests testRootsFindsCrossingsAndTouches]' started.
+Test Case '-[MathEngineTests.GraphStepsTests testRootsFindsCrossingsAndTouches]' passed (0.004 seconds).
+Test Case '-[MathEngineTests.GraphStepsTests testSketchVariety]' started.
+Test Case '-[MathEngineTests.GraphStepsTests testSketchVariety]' passed (0.122 seconds).
+Test Suite 'GraphStepsTests' passed at 2026-11-30 09:40:06.041.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 1.373 (1.374) seconds
+Test Suite 'HardIntegralTests' started at 2026-11-30 09:40:06.041.
+Test Case '-[MathEngineTests.HardIntegralTests testHardHasIntegralTasks]' started.
+Test Case '-[MathEngineTests.HardIntegralTests testHardHasIntegralTasks]' passed (0.300 seconds).
+Test Suite 'HardIntegralTests' passed at 2026-11-30 09:40:06.341.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.300 (0.301) seconds
+Test Suite 'PasteTests' started at 2026-11-30 09:40:06.341.
+Test Case '-[MathEngineTests.PasteTests testPastedPiecesParseBack]' started.
+Test Case '-[MathEngineTests.PasteTests testPastedPiecesParseBack]' passed (0.042 seconds).
+Test Case '-[MathEngineTests.PasteTests testPastingASumNextToSomethingAddsBrackets]' started.
+Test Case '-[MathEngineTests.PasteTests testPastingASumNextToSomethingAddsBrackets]' passed (0.000 seconds).
+Test Suite 'PasteTests' passed at 2026-11-30 09:40:06.385.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.043 (0.043) seconds
+Test Suite 'SampleOutputTests' started at 2026-11-30 09:40:06.385.
+Test Case '-[MathEngineTests.SampleOutputTests testPrintSamples]' started.
+Test Case '-[MathEngineTests.SampleOutputTests testPrintSamples]' passed (0.008 seconds).
+Test Suite 'SampleOutputTests' passed at 2026-11-30 09:40:06.393.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.008 (0.009) seconds
+Test Suite 'SingleBracketTests' started at 2026-11-30 09:40:06.393.
+Test Case '-[MathEngineTests.SingleBracketTests testCloseOnlyWrapsWhatCameBefore]' started.
+Test Case '-[MathEngineTests.SingleBracketTests testCloseOnlyWrapsWhatCameBefore]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.SingleBracketTests testOpenOnlyWrapsWhatComesAfter]' started.
+Test Case '-[MathEngineTests.SingleBracketTests testOpenOnlyWrapsWhatComesAfter]' passed (0.001 seconds).
+Test Suite 'SingleBracketTests' passed at 2026-11-30 09:40:06.396.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'SketchGuideTests' started at 2026-11-30 09:40:06.396.
+Test Case '-[MathEngineTests.SketchGuideTests testGuideJoinsTheUsersDrawing]' started.
+Test Case '-[MathEngineTests.SketchGuideTests testGuideJoinsTheUsersDrawing]' passed (0.013 seconds).
+Test Suite 'SketchGuideTests' passed at 2026-11-30 09:40:06.409.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.013 (0.013) seconds
+Test Suite 'SketchTests' started at 2026-11-30 09:40:06.409.
+Test Case '-[MathEngineTests.SketchTests testChangeProblemsAreValidAndSolvable]' started.
+Test Case '-[MathEngineTests.SketchTests testChangeProblemsAreValidAndSolvable]' passed (9.752 seconds).
+Test Case '-[MathEngineTests.SketchTests testEachRegionHasItsOwnHint]' started.
+Test Case '-[MathEngineTests.SketchTests testEachRegionHasItsOwnHint]' passed (0.073 seconds).
+Test Case '-[MathEngineTests.SketchTests testEraseBandKeepsOutsideParts]' started.
+Test Case '-[MathEngineTests.SketchTests testEraseBandKeepsOutsideParts]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testEraserCutsALongStraightSegment]' started.
+Test Case '-[MathEngineTests.SketchTests testEraserCutsALongStraightSegment]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testEraserCutsOnlyTheMiddle]' started.
+Test Case '-[MathEngineTests.SketchTests testEraserCutsOnlyTheMiddle]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testEraserLeavesOtherStrokesAlone]' started.
+Test Case '-[MathEngineTests.SketchTests testEraserLeavesOtherStrokesAlone]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testEveryGeneratedProblemWorksInEveryMode]' started.
+Test Case '-[MathEngineTests.SketchTests testEveryGeneratedProblemWorksInEveryMode]' passed (21.967 seconds).
+Test Case '-[MathEngineTests.SketchTests testExactSketchPassesEveryMode]' started.
+Test Case '-[MathEngineTests.SketchTests testExactSketchPassesEveryMode]' passed (0.040 seconds).
+Test Case '-[MathEngineTests.SketchTests testFlagsTheRightRegion]' started.
+Test Case '-[MathEngineTests.SketchTests testFlagsTheRightRegion]' passed (0.038 seconds).
+Test Case '-[MathEngineTests.SketchTests testHalfDrawnFails]' started.
+Test Case '-[MathEngineTests.SketchTests testHalfDrawnFails]' passed (0.008 seconds).
+Test Case '-[MathEngineTests.SketchTests testPrecisionAcceptsCarefulRejectsRough]' started.
+Test Case '-[MathEngineTests.SketchTests testPrecisionAcceptsCarefulRejectsRough]' passed (0.104 seconds).
+Test Case '-[MathEngineTests.SketchTests testProportionsIgnoresVerticalScale]' started.
+Test Case '-[MathEngineTests.SketchTests testProportionsIgnoresVerticalScale]' passed (0.151 seconds).
+Test Case '-[MathEngineTests.SketchTests testReferenceCaseShape]' started.
+Test Case '-[MathEngineTests.SketchTests testReferenceCaseShape]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testShapeOnlyAcceptsRightStructure]' started.
+Test Case '-[MathEngineTests.SketchTests testShapeOnlyAcceptsRightStructure]' passed (0.039 seconds).
+Test Case '-[MathEngineTests.SketchTests testStandardAcceptsSomewhatRough]' started.
+Test Case '-[MathEngineTests.SketchTests testStandardAcceptsSomewhatRough]' passed (0.006 seconds).
+Test Case '-[MathEngineTests.SketchTests testTransformsComputeTheRightGraph]' started.
+Test Case '-[MathEngineTests.SketchTests testTransformsComputeTheRightGraph]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.SketchTests testWrongShapesFailEveryMode]' started.
+Test Case '-[MathEngineTests.SketchTests testWrongShapesFailEveryMode]' passed (0.633 seconds).
+Test Suite 'SketchTests' passed at 2026-11-30 09:40:39.225.
+	 Executed 17 tests, with 0 failures (0 unexpected) in 32.813 (32.817) seconds
+Test Suite 'SolutionSampleTests' started at 2026-11-30 09:40:39.225.
+Test Case '-[MathEngineTests.SolutionSampleTests testPrintSamples]' started.
+SAMPLE integral easy [Basic trig integral] f = -(5*sin(2*x))   ref = (5)/(2)*cos(2*x)
+SAMPLE integral easy [Exponential] f = 5*exp(2*x)   ref = (5)/(2)*exp(2*x)
+SAMPLE integral easy [Power rule] f = 4*sqrt(x)   ref = (8)/(3)*(x)^((3)/(2))
+SAMPLE integral easy [Power rule] f = 6*sqrt(x)   ref = 4*(x)^((3)/(2))
+SAMPLE integral medium [Substitution] f = x*exp(3*(x)^(2))   ref = (1)/(6)*exp(3*(x)^(2))
+SAMPLE integral medium [Substitution (f′/f)] f = ((6*x + 12))/((((x)^(2) + 4*x) + 8))   ref = 3*ln((((x)^(2) + 4*x) + 8))
+SAMPLE integral medium [Integration by parts] f = x*sin(3*x)   ref = (-((1)/(3)*x*cos(3*x)) + (1)/(9)*sin(3*x))
+SAMPLE integral medium [Integration by parts] f = x*sin(4*x)   ref = (-((1)/(4)*x*cos(4*x)) + (1)/(16)*sin(4*x))
+SAMPLE integral hard [Integration by parts (cyclic)] f = exp(2*x)*sin(x)   ref = exp(2*x)*((2)/(5)*sin(x) - (1)/(5)*cos(x))
+SAMPLE integral hard [Trig identities] f = (sin(x))^(2)*(cos(x))^(2)   ref = ((1)/(8)*x - (1)/(32)*sin(4*x))
+SAMPLE integral hard [Substitution] f = (x)/(sqrt(((x)^(2) + 6)))   ref = sqrt(((x)^(2) + 6))
+SAMPLE integral hard [Substitution] f = (sin(ln(x)))/(x)   ref = -(cos(ln(x)))
+SAMPLE integral bagrut [f′/f and power rule] f = ((8*x)/(((x)^(2) + 1)) + (-3)/((x)^(2)))   ref = (4*ln(((x)^(2) + 1)) + 3*(1)/(x))
+SAMPLE integral bagrut [Linear inner function] f = ((4)/(sqrt((4*x + 4))) + 2*cos(4*x))   ref = (2*sqrt((4*x + 4)) + (1)/(2)*sin(4*x))
+SAMPLE integral bagrut [Standard integrals] f = ((1)/((cos(x))^(2)) - 4*sin(x))   ref = (tan(x) + 4*cos(x))
+SAMPLE integral bagrut [Standard integrals] f = ((3)/((cos(x))^(2)) - 3*sin(x))   ref = (3*tan(x) + 3*cos(x))
+SAMPLE derivative easy [Chain rule] f = sin((((x)^(2) - 3*x) + 1))   ref = cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+SAMPLE derivative easy [Quotient rule] f = (sqrt((((x)^(2))^(2) + 2)))/(((x)^(2) + exp(x)))   ref = (((1)/(2*sqrt((((x)^(2))^(2) + 2)))*2*(x)^(2)*2*x*((x)^(2) + exp(x)) - sqrt((((x)^(2))^(2) + 2))*(2*x + exp(x))))/((((x)^(2) + exp(x)))^(2))
+SAMPLE derivative easy [Product + chain rule] f = (x)^(2)*sin(3*x)   ref = (2*x*sin(3*x) + (x)^(2)*3*cos(3*x))
+SAMPLE derivative easy [Quotient rule] f = (sin((x)^(2)))/((3 + cos(x)))   ref = ((cos((x)^(2))*2*x*(3 + cos(x)) + sin((x)^(2))*sin(x)))/(((3 + cos(x)))^(2))
+SAMPLE derivative medium [Chain rule (two layers)] f = exp(sin((((x)^(2) - 3*x) + 1)))   ref = exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+SAMPLE derivative medium [Product + chain rule] f = exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))   ref = (-(exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))) + exp(-(x))*(1)/((((2*(x)^(2) + 5))^(2) + 2))*2*(2*(x)^(2) + 5)*4*x)
+SAMPLE derivative medium [Product + chain rule] f = sin(x)*arctan(((x)^(3) - x))   ref = (cos(x)*arctan(((x)^(3) - x)) + sin(x)*(1)/((1 + (((x)^(3) - x))^(2)))*(3*(x)^(2) - 1))
+SAMPLE derivative medium [Product + chain rule] f = ((x)^(2) - 2)*arctan(((x)^(3) - 3*x))   ref = (2*x*arctan(((x)^(3) - 3*x)) + ((x)^(2) - 2)*(1)/((1 + (((x)^(3) - 3*x))^(2)))*(3*(x)^(2) - 3))
+SAMPLE derivative hard [Quotient + nested chain rule] f = (exp(sin((((x)^(2) - 3*x) + 1))))/((exp(x) + 1))   ref = ((exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)*(exp(x) + 1) - exp(sin((((x)^(2) - 3*x) + 1)))*exp(x)))/(((exp(x) + 1))^(2))
+SAMPLE derivative hard [Product + nested chain rule] f = ln(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*sqrt(((((x)^(2) + 1))^(2) + 2))   ref = ((1)/(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*2*ln(((((x)^(3) - x))^(2) + 3))*(1)/(((((x)^(3) - x))^(2) + 3))*2*((x)^(3) - x)*(3*(x)^(2) - 1)*sqrt(((((x)^(2) + 1))^(2) + 2)) + ln(((ln(((((x)^(3) - x))^(2) + 3)))^(2) + 2))*(1)/(2*sqrt(((((x)^(2) + 1))^(2) + 2)))*2*((x)^(2) + 1)*2*x)
+SAMPLE derivative hard [Product + nested chain rule] f = arctan(sin((((x)^(2) - 3*x) + 2)))*arctan((x)^(2))   ref = ((1)/((1 + (sin((((x)^(2) - 3*x) + 2)))^(2)))*cos((((x)^(2) - 3*x) + 2))*(2*x - 3)*arctan((x)^(2)) + arctan(sin((((x)^(2) - 3*x) + 2)))*(1)/((1 + ((x)^(2))^(2)))*2*x)
+SAMPLE derivative hard [Product + nested chain rule] f = arctan(ln(((exp(x))^(2) + 3)))*cos((x)^(2))   ref = ((1)/((1 + (ln(((exp(x))^(2) + 3)))^(2)))*(1)/(((exp(x))^(2) + 3))*2*exp(x)*exp(x)*cos((x)^(2)) - arctan(ln(((exp(x))^(2) + 3)))*sin((x)^(2))*2*x)
+SAMPLE derivative bagrut [Chain rule (two layers)] f = exp(sin((((x)^(2) - 3*x) + 1)))   ref = exp(sin((((x)^(2) - 3*x) + 1)))*cos((((x)^(2) - 3*x) + 1))*(2*x - 3)
+SAMPLE derivative bagrut [Product + chain rule] f = exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))   ref = (-(exp(-(x))*ln((((2*(x)^(2) + 5))^(2) + 2))) + exp(-(x))*(1)/((((2*(x)^(2) + 5))^(2) + 2))*2*(2*(x)^(2) + 5)*4*x)
+SAMPLE derivative bagrut [Product + chain rule] f = sin(x)*sin(((x)^(3) - x))   ref = (cos(x)*sin(((x)^(3) - x)) + sin(x)*cos(((x)^(3) - x))*(3*(x)^(2) - 1))
+SAMPLE derivative bagrut [Product + chain rule] f = ((x)^(2) - 2)*sin(((x)^(3) - 3*x))   ref = (2*x*sin(((x)^(3) - 3*x)) + ((x)^(2) - 2)*cos(((x)^(3) - 3*x))*(3*(x)^(2) - 3))
+SAMPLE ===== reference
+SAMPLE [heading] The function
+SAMPLE   {f(x) = (sin(x))^(2)*cos(2*x)}
+SAMPLE on the interval −π/4 ≤ x ≤ π/4.
+SAMPLE [heading] Step 1 · Domain
+SAMPLE f is defined for every x.
+SAMPLE On −π/4 ≤ x ≤ π/4 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] y-axis (x = 0)
+SAMPLE   f(0) = 0  →  the point (0, 0)
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • sin²x = 0
+SAMPLE     sin x = 0
+SAMPLE       ⇒ x = πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+SAMPLE   • cos 2x = 0
+SAMPLE     cos(2x) = 0
+SAMPLE       ⇒ 2x = π/2 + πn
+SAMPLE       None of these lie inside the interval.
+SAMPLE   [result] On −π/4 < x < π/4:  x = 0
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = 2*sin(x)*cos(3*x)}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   Product and chain rule: f′(x) = 2 sin x cos x·cos 2x − 2sin²x·sin 2x = 2 sin x·(cos x cos 2x − sin x sin 2x) = 2 sin x·cos 3x  (cos(A + B) = cos A cos B − sin A sin B)
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • sin x = 0
+SAMPLE     sin x = 0
+SAMPLE       ⇒ x = πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+SAMPLE   • cos 3x = 0
+SAMPLE     cos(3x) = 0
+SAMPLE       ⇒ 3x = π/2 + πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = −π/6,  x = π/6
+SAMPLE   [result] On −π/4 < x < π/4:  x = −π/6,  x = 0,  x = π/6
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+SAMPLE   −π/4 < x < −π/6:   f′(−0.7) ≈ 0.65 > 0   ↗ increasing
+SAMPLE   −π/6 < x < 0:   f′(−π/12) ≈ −0.366 < 0   ↘ decreasing
+SAMPLE   0 < x < π/6:   f′(π/12) ≈ 0.366 > 0   ↗ increasing
+SAMPLE   π/6 < x < π/4:   f′(0.7) ≈ −0.65 < 0   ↘ decreasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = −π/6: f′ changes from + to −  ⇒  maximum at (−π/6, 0.125).
+SAMPLE     Check: f″(−π/6) = −3 < 0 (∩) ✓
+SAMPLE   [result] x = 0: f′ changes from − to +  ⇒  minimum at (0, 0).
+SAMPLE     Check: f″(0) = 2 > 0 (∪) ✓
+SAMPLE   [result] x = π/6: f′ changes from + to −  ⇒  maximum at (π/6, 0.125).
+SAMPLE     Check: f″(π/6) = −3 < 0 (∩) ✓
+SAMPLE   End points: (−π/4, 0) is an end minimum (the graph rises from it), (π/4, 0) is an end minimum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = (((2*cos(x)*cos(x) - 2*sin(x)*sin(x))*cos(2*x) - 2*sin(x)*cos(x)*2*sin(2*x)) - (2*sin(x)*cos(x)*2*sin(2*x) + (sin(x))^(2)*4*cos(2*x)))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   This equation can't be solved exactly by hand. f″(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+SAMPLE     x ≈ −0.284:  f″(x) is negative just before and positive just after
+SAMPLE     x ≈ 0.284:  f″(x) is positive just before and negative just after
+SAMPLE [subheading] Sign of f″
+SAMPLE   −π/4 < x < −0.284:   f″(−π/6) = −3 < 0   ∩ bends down
+SAMPLE   −0.284 < x < 0.284:   f″(0) = 2 > 0   ∪ bends up
+SAMPLE   0.284 < x < π/4:   f″(π/6) = −3 < 0   ∩ bends down
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x ≈ −0.284: f″ changes sign  ⇒  inflection point (−0.284, 0.0662).
+SAMPLE   [result] x ≈ 0.284: f″ changes sign  ⇒  inflection point (0.284, 0.0662).
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (−π/4, 0)  — start
+SAMPLE   (−π/6, 0.125)  — maximum
+SAMPLE   (−0.284, 0.0662)  — inflection
+SAMPLE   (0, 0)  — on the x-axis, minimum
+SAMPLE   (0.284, 0.0662)  — inflection
+SAMPLE   (π/6, 0.125)  — maximum
+SAMPLE   (π/4, 0)  — end
+SAMPLE ===== x² − 3 ln x
+SAMPLE [heading] The function
+SAMPLE   {f(x) = ((x)^(2) - 3*ln(x))}
+SAMPLE on the interval 0.2 ≤ x ≤ 3.1.
+SAMPLE [heading] Step 1 · Domain
+SAMPLE ln needs a positive argument.
+SAMPLE On 0.2 ≤ x ≤ 3.1 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   This equation can't be solved exactly by hand. f(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+SAMPLE     f(x) doesn't change sign on the interval, so it has no solution here.
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = ((2*(x)^(2) - 3))/(x)}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   A fraction is 0 when its numerator is 0. The denominator x is positive (ln x needs x > 0), so solve 2x² − 3 = 0:
+SAMPLE   2x² − 3 = 0:  Δ = b² − 4ac = 0² − 4·2·(−3) = 24
+SAMPLE     x = (−b ± √Δ)/(2a) = (0 ± √24)/4  ⇒  x = √6/2 (≈ 1.22)  or  x = −√6/2 (≈ −1.22)
+SAMPLE   [result] On 0.2 < x < 3.1:  x = √6/2
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+SAMPLE   0.2 < x < √6/2:   f′(1) = −1 < 0   ↘ decreasing
+SAMPLE   √6/2 < x < 3.1:   f′(2) ≈ 2.5 > 0   ↗ increasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = √6/2: f′ changes from − to +  ⇒  minimum at (√6/2, 0.892).
+SAMPLE     Check: f″(√6/2) = 4 > 0 (∪) ✓
+SAMPLE   End points: (0.2, 4.87) is an end maximum (the graph falls from it), (3.1, 6.22) is an end maximum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = (2 + (3)/((x)^(2)))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   f″(x) = 2 + 3/x² = 0 has no solution: it is always positive.
+SAMPLE   [result] No solutions on 0.2 < x < 3.1.
+SAMPLE [subheading] Sign of f″
+SAMPLE   0.2 < x < 3.1:   f″(2) ≈ 2.75 > 0   ∪ bends up
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] No inflection points: f bends up (∪) everywhere.
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (0.2, 4.87)  — start
+SAMPLE   (√6/2, 0.892)  — minimum
+SAMPLE   (3.1, 6.22)  — end
+SAMPLE ===== hard (sin(x))^(2)*cos(3*x)
+SAMPLE [heading] The function
+SAMPLE   {f(x) = (sin(x))^(2)*cos(3*x)}
+SAMPLE on the interval −π/6 ≤ x ≤ π/6.
+SAMPLE [heading] Step 1 · Domain
+SAMPLE f is defined for every x.
+SAMPLE On −π/6 ≤ x ≤ π/6 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] y-axis (x = 0)
+SAMPLE   f(0) = 0  →  the point (0, 0)
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • sin²x = 0
+SAMPLE     sin x = 0
+SAMPLE       ⇒ x = πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+SAMPLE   • cos 3x = 0
+SAMPLE     cos(3x) = 0
+SAMPLE       ⇒ 3x = π/2 + πn
+SAMPLE       None of these lie inside the interval.
+SAMPLE   [result] On −π/6 < x < π/6:  x = 0
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = sin(x)*(2*cos(x)*cos(3*x) - 3*sin(x)*sin(3*x))}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • sin x = 0
+SAMPLE     sin x = 0
+SAMPLE       ⇒ x = πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 0
+SAMPLE   • 2cos x cos 3x − 3 sin x sin 3x = 0
+SAMPLE       x ≈ −0.355:  2cos x cos 3x − 3 sin x sin 3x is negative just before and positive just after
+SAMPLE       x ≈ 0.355:  2cos x cos 3x − 3 sin x sin 3x is positive just before and negative just after
+SAMPLE   [result] On −π/6 < x < π/6:  x ≈ −0.355,  x = 0,  x ≈ 0.355
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+SAMPLE   −π/6 < x < −0.355:   f′(−0.4) ≈ 0.164 > 0   ↗ increasing
+SAMPLE   −0.355 < x < 0:   f′(−π/12) ≈ −0.211 < 0   ↘ decreasing
+SAMPLE   0 < x < 0.355:   f′(π/12) ≈ 0.211 > 0   ↗ increasing
+SAMPLE   0.355 < x < π/6:   f′(0.4) ≈ −0.164 < 0   ↘ decreasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x ≈ −0.355: f′ changes from + to −  ⇒  maximum at (−0.355, 0.0585).
+SAMPLE     Check: f″(−0.355) ≈ −3.21 < 0 (∩) ✓
+SAMPLE   [result] x = 0: f′ changes from − to +  ⇒  minimum at (0, 0).
+SAMPLE     Check: f″(0) = 2 > 0 (∪) ✓
+SAMPLE   [result] x ≈ 0.355: f′ changes from + to −  ⇒  maximum at (0.355, 0.0585).
+SAMPLE     Check: f″(0.355) ≈ −3.21 < 0 (∩) ✓
+SAMPLE   End points: (−π/6, 0) is an end minimum (the graph rises from it), (π/6, 0) is an end minimum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = (((2*cos(x)*cos(x) - 2*sin(x)*sin(x))*cos(3*x) - 2*sin(x)*cos(x)*3*sin(3*x)) - (2*sin(x)*cos(x)*3*sin(3*x) + (sin(x))^(2)*9*cos(3*x)))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   This equation can't be solved exactly by hand. f″(x) is continuous (between asymptotes), so it is 0 wherever it changes sign (intermediate value theorem):
+SAMPLE     x ≈ −0.195:  f″(x) is negative just before and positive just after
+SAMPLE     x ≈ 0.195:  f″(x) is positive just before and negative just after
+SAMPLE [subheading] Sign of f″
+SAMPLE   −π/6 < x < −0.195:   f″(−π/12) ≈ −1.32 < 0   ∩ bends down
+SAMPLE   −0.195 < x < 0.195:   f″(0) = 2 > 0   ∪ bends up
+SAMPLE   0.195 < x < π/6:   f″(π/12) ≈ −1.32 < 0   ∩ bends down
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x ≈ −0.195: f″ changes sign  ⇒  inflection point (−0.195, 0.0313).
+SAMPLE   [result] x ≈ 0.195: f″ changes sign  ⇒  inflection point (0.195, 0.0313).
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (−π/6, 0)  — start
+SAMPLE   (−0.355, 0.0585)  — maximum
+SAMPLE   (−0.195, 0.0313)  — inflection
+SAMPLE   (0, 0)  — on the x-axis, minimum
+SAMPLE   (0.195, 0.0313)  — inflection
+SAMPLE   (0.355, 0.0585)  — maximum
+SAMPLE   (π/6, 0)  — end
+SAMPLE ===== oblique (((x)^(2) + 5))/((x + 2))
+SAMPLE [heading] The function
+SAMPLE   {f(x) = (((x)^(2) + 5))/((x + 2))}
+SAMPLE Draw the whole graph — every x where it is defined.
+SAMPLE [heading] Step 1 · Domain and asymptotes
+SAMPLE a denominator must not be 0.  So x ≠ −2.
+SAMPLE [subheading] Vertical asymptotes
+SAMPLE   x = −2 is not in the domain, and next to it |f(x)| grows without bound — a vertical asymptote.
+SAMPLE     [result] x → −2⁻:  f(x) → −∞;    x → −2⁺:  f(x) → +∞
+SAMPLE [subheading] Behaviour at the ends of the domain
+SAMPLE   Divide: (x² + 5)/(x + 2) = x − 2 + 9/(x + 2). The last part → 0 as x → ±∞, so the graph approaches the line y = x − 2 — an oblique asymptote.
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] y-axis (x = 0)
+SAMPLE   f(0) = 2.5  →  the point (0, 2.5)
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   A fraction is 0 when its numerator is 0. The denominator x + 2 is not 0 in the domain, so solve x² + 5 = 0:
+SAMPLE   x² + 5 = 0:  Δ = b² − 4ac = 0² − 4·1·5 = −20
+SAMPLE     Δ < 0, so there are no real solutions.
+SAMPLE   [result] No solutions on its domain.
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = ((((x)^(2) + 4*x) - 5))/(((x + 2))^(2))}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   Quotient rule: f′(x) = [2x(x + 2) − (x² + 5)]/(x + 2)² = (x² + 4x − 5)/(x + 2)²
+SAMPLE   A fraction is 0 when its numerator is 0. The denominator (x + 2)² is positive wherever f is defined, so solve x² + 4x − 5 = 0:
+SAMPLE   x² + 4x − 5 = 0:  Δ = b² − 4ac = 4² − 4·1·(−5) = 36
+SAMPLE     x = (−b ± √Δ)/(2a) = (−4 ± √36)/2  ⇒  x = 1  or  x = −5
+SAMPLE   [result] On its domain:  x = −5,  x = 1
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0 or undefined (at the asymptotes), so one test point in each part decides the sign there:
+SAMPLE   −∞ < x < −5:   f′(−7) ≈ 0.64 > 0   ↗ increasing
+SAMPLE   −5 < x < −2:   f′(−4) ≈ −1.25 < 0   ↘ decreasing
+SAMPLE   −2 < x < 1:   f′(−1) = −8 < 0   ↘ decreasing
+SAMPLE   1 < x < ∞:   f′(3) ≈ 0.64 > 0   ↗ increasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = −5: f′ changes from + to −  ⇒  maximum at (−5, −10).
+SAMPLE     Check: f″(−5) ≈ −0.667 < 0 (∩) ✓
+SAMPLE   [result] x = 1: f′ changes from − to +  ⇒  minimum at (1, 2).
+SAMPLE     Check: f″(1) ≈ 0.667 > 0 (∪) ✓
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = (18)/(((x + 2))^(3))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   f″(x) = 18/(x + 2)³ = 0 has no solution: the top is never 0.
+SAMPLE   [result] No solutions on its domain.
+SAMPLE [subheading] Sign of f″
+SAMPLE   −∞ < x < −2:   f″(−6) ≈ −0.281 < 0   ∩ bends down
+SAMPLE   −2 < x < ∞:   f″(2) ≈ 0.281 > 0   ∪ bends up
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] No inflection points: the bending only changes across an asymptote, which isn't part of the graph.
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE First draw the asymptotes as dashed lines; the graph gets closer and closer to them without touching.
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (−5, −10)  — maximum
+SAMPLE   x = −2:  vertical asymptote x = −2: −∞ on the left, +∞ on the right
+SAMPLE   (1, 2)  — minimum
+SAMPLE   both ends: close to the oblique asymptote y = x − 2
+SAMPLE ===== bagrut 3*(exp(x))/((x - 2))
+SAMPLE [heading] The function
+SAMPLE   {f(x) = 3*(exp(x))/((x - 2))}
+SAMPLE on the interval −2 ≤ x ≤ 4.5.
+SAMPLE [heading] Step 1 · Domain and asymptotes
+SAMPLE a denominator must not be 0.  So x ≠ 2.
+SAMPLE [subheading] Vertical asymptotes
+SAMPLE   x = 2 is not in the domain, and next to it |f(x)| grows without bound — a vertical asymptote.
+SAMPLE     [result] x → 2⁻:  f(x) → −∞;    x → 2⁺:  f(x) → +∞
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] y-axis (x = 0)
+SAMPLE   f(0) = −1.5  →  the point (0, −1.5)
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   (The factor 3 in front doesn't change where f is 0.)
+SAMPLE   eˣ/(x − 2) = 0 has no solution: the top eˣ is never 0.
+SAMPLE   [result] No solutions on −2 < x < 4.5.
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = 3*(exp(x)*(x - 3))/(((x - 2))^(2))}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   (The factor 3 in front doesn't change where f′ is 0.)
+SAMPLE   Quotient rule: f′(x) = [eˣ(x − 2) − eˣ]/(x − 2)² = eˣ(x − 3)/(x − 2)². The denominator is positive in the domain:
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • eˣ = 0
+SAMPLE     eˣ = 0 has no solution: an exponential is always positive.
+SAMPLE   • x − 3 = 0
+SAMPLE     x − 3 = 0  ⇒  x = 3
+SAMPLE   [result] On −2 < x < 4.5:  x = 3
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0 or undefined (at the asymptotes), so one test point in each part decides the sign there:
+SAMPLE   −2 < x < 2:   f′(0) ≈ −2.25 < 0   ↘ decreasing
+SAMPLE   2 < x < 3:   f′(2.5) ≈ −73.1 < 0   ↘ decreasing
+SAMPLE   3 < x < 4.5:   f′(4) ≈ 40.9 > 0   ↗ increasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = 3: f′ changes from − to +  ⇒  minimum at (3, 60.3).
+SAMPLE     Check: f″(3) ≈ 60.3 > 0 (∪) ✓
+SAMPLE   End points: (−2, −0.102) is an end maximum (the graph falls from it), (4.5, 108) is an end maximum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = 3*(exp(x)*(((x)^(2) - 6*x) + 10))/(((x - 2))^(3))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   (The factor 3 in front doesn't change where f″ is 0.)
+SAMPLE   The denominator (x − 2)³ is never 0 in the domain, so look at the top:
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • eˣ = 0
+SAMPLE     eˣ = 0 has no solution: an exponential is always positive.
+SAMPLE   • x² − 6x + 10 = 0
+SAMPLE     x² − 6x + 10 = 0:  Δ = b² − 4ac = (−6)² − 4·1·10 = −4
+SAMPLE       Δ < 0, so there are no real solutions.
+SAMPLE   [result] No solutions on −2 < x < 4.5.
+SAMPLE [subheading] Sign of f″
+SAMPLE   −2 < x < 2:   f″(0) ≈ −3.75 < 0   ∩ bends down
+SAMPLE   2 < x < 4.5:   f″(3) ≈ 60.3 > 0   ∪ bends up
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] No inflection points: the bending only changes across an asymptote, which isn't part of the graph.
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE First draw the asymptotes as dashed lines; the graph gets closer and closer to them without touching.
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (−2, −0.102)  — start
+SAMPLE   x = 2:  vertical asymptote x = 2: −∞ on the left, +∞ on the right
+SAMPLE   (3, 60.3)  — minimum
+SAMPLE   (4.5, 108)  — end
+SAMPLE ===== bagrut ((sin(x))^(2) - cos(x))
+SAMPLE [heading] The function
+SAMPLE   {f(x) = ((sin(x))^(2) - cos(x))}
+SAMPLE on the interval 0 ≤ x ≤ 2π.
+SAMPLE [heading] Step 1 · Domain
+SAMPLE f is defined for every x.
+SAMPLE On 0 ≤ x ≤ 2π it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] y-axis (x = 0)
+SAMPLE   f(0) = −1  →  the point (0, −1)
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   sin²x = 1 − cos²x:  1 − cos²x − cos x = 0  ⇒  cos²x + cos x − 1 = 0
+SAMPLE   Substitute t = cos x  (−1 ≤ t ≤ 1):
+SAMPLE     t² + t − 1 = 0:  Δ = b² − 4ac = 1² − 4·1·(−1) = 5
+SAMPLE       t = (−b ± √Δ)/(2a) = (−1 ± √5)/2  ⇒  t = (−1 + √5)/2 (≈ 0.618)  or  t = (−1 − √5)/2 (≈ −1.62)
+SAMPLE     cos x = (−1 + √5)/2
+SAMPLE       ⇒ x = ±arccos((−1 + √5)/2) + 2πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x ≈ 0.905,  x ≈ 5.38
+SAMPLE     t = (−1 − √5)/2 ≈ −1.62 is outside [−1, 1]: no x.
+SAMPLE   [result] On 0 < x < 2π:  x ≈ 0.905,  x ≈ 5.38
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = sin(x)*(2*cos(x) + 1)}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   f′(x) = 2 sin x cos x + sin x = sin x·(2cos x + 1)
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • sin x = 0
+SAMPLE     sin x = 0
+SAMPLE       ⇒ x = πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = π
+SAMPLE   • 2cos x + 1 = 0
+SAMPLE     cos x = −1/2
+SAMPLE       ⇒ x = ±2π/3 + 2πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x = 2π/3,  x = 4π/3
+SAMPLE   [result] On 0 < x < 2π:  x = 2π/3,  x = π,  x = 4π/3
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+SAMPLE   0 < x < 2π/3:   f′(π/3) ≈ 1.73 > 0   ↗ increasing
+SAMPLE   2π/3 < x < π:   f′(5π/6) ≈ −0.366 < 0   ↘ decreasing
+SAMPLE   π < x < 4π/3:   f′(7π/6) ≈ 0.366 > 0   ↗ increasing
+SAMPLE   4π/3 < x < 2π:   f′(5π/3) ≈ −1.73 < 0   ↘ decreasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = 2π/3: f′ changes from + to −  ⇒  maximum at (2π/3, 1.25).
+SAMPLE     Check: f″(2π/3) ≈ −1.5 < 0 (∩) ✓
+SAMPLE   [result] x = π: f′ changes from − to +  ⇒  minimum at (π, 1).
+SAMPLE     Check: f″(π) = 1 > 0 (∪) ✓
+SAMPLE   [result] x = 4π/3: f′ changes from + to −  ⇒  maximum at (4π/3, 1.25).
+SAMPLE     Check: f″(4π/3) ≈ −1.5 < 0 (∩) ✓
+SAMPLE   End points: (0, −1) is an end minimum (the graph rises from it), (2π, −1) is an end minimum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = ((4*(cos(x))^(2) + cos(x)) - 2)}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   f″(x) = 2cos 2x + cos x, and cos 2x = 2cos²x − 1:  f″(x) = 4cos²x + cos x − 2
+SAMPLE   Substitute t = cos x  (−1 ≤ t ≤ 1):
+SAMPLE     4t² + t − 2 = 0:  Δ = b² − 4ac = 1² − 4·4·(−2) = 33
+SAMPLE       t = (−b ± √Δ)/(2a) = (−1 ± √33)/8  ⇒  t = (−1 + √33)/8 (≈ 0.593)  or  t = (−1 − √33)/8 (≈ −0.843)
+SAMPLE     cos x = (−1 + √33)/8
+SAMPLE       ⇒ x = ±arccos((−1 + √33)/8) + 2πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x ≈ 0.936,  x ≈ 5.35
+SAMPLE     cos x = (−1 − √33)/8
+SAMPLE       ⇒ x = ±arccos((−1 − √33)/8) + 2πn
+SAMPLE       Inside the interval (n = …, −1, 0, 1, …):  x ≈ 2.57,  x ≈ 3.71
+SAMPLE   [result] On 0 < x < 2π:  x ≈ 0.936,  x ≈ 2.57,  x ≈ 3.71,  x ≈ 5.35
+SAMPLE [subheading] Sign of f″
+SAMPLE   0 < x < 0.936:   f″(π/6) ≈ 1.87 > 0   ∪ bends up
+SAMPLE   0.936 < x < 2.57:   f″(7π/12) ≈ −1.99 < 0   ∩ bends down
+SAMPLE   2.57 < x < 3.71:   f″(π) = 1 > 0   ∪ bends up
+SAMPLE   3.71 < x < 5.35:   f″(17π/12) ≈ −1.99 < 0   ∩ bends down
+SAMPLE   5.35 < x < 2π:   f″(11π/6) ≈ 1.87 > 0   ∪ bends up
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x ≈ 0.936: f″ changes sign  ⇒  inflection point (0.936, 0.0552).
+SAMPLE   [result] x ≈ 2.57: f″ changes sign  ⇒  inflection point (2.57, 1.13).
+SAMPLE   [result] x ≈ 3.71: f″ changes sign  ⇒  inflection point (3.71, 1.13).
+SAMPLE   [result] x ≈ 5.35: f″ changes sign  ⇒  inflection point (5.35, 0.0552).
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (0, −1)  — start
+SAMPLE   (0.905, 0)  — on the x-axis
+SAMPLE   (0.936, 0.0552)  — inflection
+SAMPLE   (2π/3, 1.25)  — maximum
+SAMPLE   (2.57, 1.13)  — inflection
+SAMPLE   (π, 1)  — minimum
+SAMPLE   (3.71, 1.13)  — inflection
+SAMPLE   (4π/3, 1.25)  — maximum
+SAMPLE   (5.35, 0.0552)  — inflection
+SAMPLE   (5.38, 0)  — on the x-axis
+SAMPLE   (2π, −1)  — end
+SAMPLE ===== bagrut ((ln(x))^(2) - 2*ln(x))
+SAMPLE [heading] The function
+SAMPLE   {f(x) = ((ln(x))^(2) - 2*ln(x))}
+SAMPLE on the interval 0.15 ≤ x ≤ 9.
+SAMPLE [heading] Step 1 · Domain
+SAMPLE ln needs a positive argument.
+SAMPLE On 0.15 ≤ x ≤ 9 it is defined and continuous, so there are no vertical asymptotes here (and on a closed interval no horizontal ones either).
+SAMPLE [heading] Step 2 · Intercepts with the axes
+SAMPLE [subheading] x-axis: solve f(x) = 0
+SAMPLE   A product is 0 exactly when one of its factors is 0:
+SAMPLE   • ln x = 0
+SAMPLE     ln x = 0  ⇒  x = 1
+SAMPLE   • ln x − 2 = 0
+SAMPLE     ln x = 2  ⇒  x = e²  (≈ 7.39)
+SAMPLE   [result] On 0.15 < x < 9:  x = 1,  x = e²
+SAMPLE [heading] Step 3 · Extreme points
+SAMPLE [subheading] The derivative
+SAMPLE   Differentiate and factor:  {f′(x) = (2*(ln(x) - 1))/(x)}
+SAMPLE [subheading] Solve f′(x) = 0
+SAMPLE   A fraction is 0 when its numerator is 0. The denominator x is positive (x > 0), so solve 2(ln x − 1) = 0:
+SAMPLE   ln x = 1  ⇒  x = e  (≈ 2.72)
+SAMPLE   [result] On 0.15 < x < 9:  x = e
+SAMPLE [subheading] Sign of f′ — the proof
+SAMPLE   f′ can only change sign where it is 0, so one test point in each part decides the sign there:
+SAMPLE   0.15 < x < e:   f′(1) = −2 < 0   ↘ decreasing
+SAMPLE   e < x < 9:   f′(6) ≈ 0.264 > 0   ↗ increasing
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = e: f′ changes from − to +  ⇒  minimum at (e, −1).
+SAMPLE     Check: f″(e) ≈ 0.271 > 0 (∪) ✓
+SAMPLE   End points: (0.15, 7.39) is an end maximum (the graph falls from it), (9, 0.433) is an end maximum.
+SAMPLE [heading] Step 4 · Inflection points
+SAMPLE [subheading] The second derivative
+SAMPLE   Differentiate f′ again:  {f″(x) = (2*(2 - ln(x)))/((x)^(2))}
+SAMPLE [subheading] Solve f″(x) = 0
+SAMPLE   A fraction is 0 when its numerator is 0. The denominator x² is positive, so solve 2(2 − ln x) = 0:
+SAMPLE   ln x = 2  ⇒  x = e²  (≈ 7.39)
+SAMPLE   [result] On 0.15 < x < 9:  x = e²
+SAMPLE [subheading] Sign of f″
+SAMPLE   0.15 < x < e²:   f″(4) ≈ 0.0767 > 0   ∪ bends up
+SAMPLE   e² < x < 9:   f″(8) ≈ −0.00248 < 0   ∩ bends down
+SAMPLE [subheading] Conclusion
+SAMPLE   [result] x = e²: f″ changes sign  ⇒  inflection point (e², 0).
+SAMPLE [heading] Step 5 · Draw it
+SAMPLE Plot these points from left to right and join them, rising/falling (Step 3) and bending (Step 4) as found:
+SAMPLE   (0.15, 7.39)  — start
+SAMPLE   (1, 0)  — on the x-axis
+SAMPLE   (e, −1)  — minimum
+SAMPLE   (e², 0)  — on the x-axis, inflection
+SAMPLE   (9, 0.433)  — end
+SAMPLE ===== anti g(x) = ∫ f(x) dx,  g(−π) = 0.5
+SAMPLE [heading] What you have
+SAMPLE Only the grey graph of f — everything below is read off the picture, no formula and no exact values needed.
+SAMPLE [result] Task: g(x) = ∫ f(x) dx,  g(−π) = 0.5
+SAMPLE [heading] Step 1 · Mark the key points of f
+SAMPLE Put a letter on every point where something happens (they're marked on the graph below):
+SAMPLE   A — left end, above the x-axis
+SAMPLE   B — on the x-axis
+SAMPLE   C — dip, below the x-axis
+SAMPLE   D — on the x-axis
+SAMPLE   E — peak, above the x-axis
+SAMPLE   F — on the x-axis
+SAMPLE   G — dip, below the x-axis
+SAMPLE   H — on the x-axis
+SAMPLE   I — peak, above the x-axis
+SAMPLE   J — right end, above the x-axis
+SAMPLE [heading] Step 2 · The rule
+SAMPLE   g′ = f: where f is above the x-axis g rises, where f is below it g falls.
+SAMPLE   Where f crosses the x-axis g turns: a maximum if f goes from + to −, a minimum if from − to +.
+SAMPLE   Where f has a peak or a dip, g is steepest: an inflection point of g.
+SAMPLE   Start at the given point and follow these rules from left to right.
+SAMPLE [heading] Step 3 · Move each point
+SAMPLE   A → A′: g starts at the given point (−π, 0.5) and rises from there (f is positive)
+SAMPLE   B → B′: f changes from + to −, so g has a maximum at this x — a peak of g
+SAMPLE   C → C′: f dips here, so g is steepest here — an inflection point of g
+SAMPLE   D → D′: f changes from − to +, so g has a minimum at this x — a dip of g
+SAMPLE   E → E′: f peaks here, so g is steepest Test Case '-[MathEngineTests.SolutionSampleTests testPrintSamples]' passed (3.380 seconds).
+Test Suite 'SolutionSampleTests' passed at 2026-11-30 09:40:42.606.
+	 Executed 1 test, with 0 failures (0 unexpected) in 3.380 (3.381) seconds
+Test Suite 'StepsTests' started at 2026-11-30 09:40:42.606.
+Test Case '-[MathEngineTests.StepsTests testDerivativeStepsEndWithTheRightAnswer]' started.
+Test Case '-[MathEngineTests.StepsTests testDerivativeStepsEndWithTheRightAnswer]' passed (0.000 seconds).
+Test Case '-[MathEngineTests.StepsTests testDiagnosisFindsAPoint]' started.
+Test Case '-[MathEngineTests.StepsTests testDiagnosisFindsAPoint]' passed (0.001 seconds).
+Test Case '-[MathEngineTests.StepsTests testEveryDerivativeStepIsCorrect]' started.
+Test Case '-[MathEngineTests.StepsTests testEveryDerivativeStepIsCorrect]' passed (0.073 seconds).
+Test Case '-[MathEngineTests.StepsTests testIntegralProblemsHaveSteps]' started.
+Test Case '-[MathEngineTests.StepsTests testIntegralProblemsHaveSteps]' passed (0.028 seconds).
+Test Case '-[MathEngineTests.StepsTests testNoRepeats]' started.
+Test Case '-[MathEngineTests.StepsTests testNoRepeats]' passed (0.005 seconds).
+Test Case '-[MathEngineTests.StepsTests testOldSavedProblemStillDecodes]' started.
+Test Case '-[MathEngineTests.StepsTests testOldSavedProblemStillDecodes]' passed (0.001 seconds).
+Test Suite 'StepsTests' passed at 2026-11-30 09:40:42.717.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.110 (0.111) seconds
+Test Suite 'StrictnessDebug' started at 2026-11-30 09:40:42.717.
+Test Case '-[MathEngineTests.StrictnessDebug testPrintFlatPeakEscapes]' started.
+Test Case '-[MathEngineTests.StrictnessDebug testPrintFlatPeakEscapes]' passed (0.571 seconds).
+Test Suite 'StrictnessDebug' passed at 2026-11-30 09:40:43.288.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.571 (0.571) seconds
+Test Suite 'StrictnessReport' started at 2026-11-30 09:40:43.288.
+Test Case '-[MathEngineTests.StrictnessReport testPrintAcceptanceRates]' started.
+Test Case '-[MathEngineTests.StrictnessReport testPrintAcceptanceRates]' passed (295.695 seconds).
+Test Suite 'StrictnessReport' passed at 2026-11-30 09:45:38.983.
+	 Executed 1 test, with 0 failures (0 unexpected) in 295.695 (295.695) seconds
+Test Suite 'TracingTests' started at 2026-11-30 09:45:38.984.
+Test Case '-[MathEngineTests.TracingTests testTracedChangeAnswersPassInEveryMode]' started.
+Test Case '-[MathEngineTests.TracingTests testTracedChangeAnswersPassInEveryMode]' passed (5.131 seconds).
+Test Case '-[MathEngineTests.TracingTests testTracedSketchesPassInEveryMode]' started.
+Test Case '-[MathEngineTests.TracingTests testTracedSketchesPassInEveryMode]' passed (7.197 seconds).
+Test Suite 'TracingTests' passed at 2026-11-30 09:45:51.313.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 12.328 (12.329) seconds
+Test Suite 'VarietyTests' started at 2026-11-30 09:45:51.313.
+Test Case '-[MathEngineTests.VarietyTests testConsecutiveChangesLookDifferent]' started.
+Test Case '-[MathEngineTests.VarietyTests testConsecutiveChangesLookDifferent]' passed (2.069 seconds).
+Test Case '-[MathEngineTests.VarietyTests testConsecutiveSketchesLookDifferent]' started.
+Test Case '-[MathEngineTests.VarietyTests testConsecutiveSketchesLookDifferent]' passed (6.064 seconds).
+Test Suite 'VarietyTests' passed at 2026-11-30 09:45:59.446.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 8.133 (8.134) seconds
+Test Suite 'MathEnginePackageTests.xctest' passed at 2026-11-30 09:45:59.447.
+	 Executed 81 tests, with 0 failures (0 unexpected) in 434.150 (434.175) seconds
+Test Suite 'All tests' passed at 2026-11-30 09:45:59.447.
+	 Executed 81 tests, with 0 failures (0 unexpected) in 434.150 (434.181) seconds
+here — an inflection point of g
+SAMPLE   F → F′: f changes from + to −, so g has a maximum at this x — a peak of g
+SAMPLE   G → G′: f dips here, so g is steepest here — an inflection point of g
+SAMPLE   H → H′: f changes from − to +, so g has a minimum at this x — a dip of g
+SAMPLE   I → I′: f peaks here, so g is steepest here — an inflection point of g
+SAMPLE   J → J′: g rises into this end (f is positive there)
+SAMPLE [heading] Step 4 · Join the new points
+SAMPLE   A′ to B′: g rises — f is above the x-axis there
+SAMPLE   B′ to C′: g falls — f is below the x-axis there
+SAMPLE   C′ to D′: g falls — f is below the x-axis there
+SAMPLE   D′ to E′: g rises — f is above the x-axis there
+SAMPLE   E′ to F′: g rises — f is above the x-axis there
+SAMPLE   F′ to G′: g falls — f is below the x-axis there
+SAMPLE   G′ to H′: g falls — f is below the x-axis there
+SAMPLE   H′ to I′: g rises — f is above the x-axis there
+SAMPLE   I′ to J′: g rises — f is above the x-axis there
+SAMPLE Between the points g bends up (∪) where f rises and down (∩) where f falls. There's no need for exact heights beyond the given starting point — the shape between the marked points is enough.
+SAMPLE ===== change graph-only g(x) = |f(x)|
+SAMPLE [heading] What you have
+SAMPLE Only the grey graph of f — everything below is read off the picture, no formula and no exact values needed.
+SAMPLE [result] Task: g(x) = |f(x)|
+SAMPLE [heading] Step 1 · Mark the key points of f
+SAMPLE Put a letter on every point where something happens (they're marked on the graph below):
+SAMPLE   A — left end, below the x-axis
+SAMPLE   B — dip, below the x-axis
+SAMPLE   C — on the x-axis
+SAMPLE   D — peak, above the x-axis
+SAMPLE   E — right end, above the x-axis
+SAMPLE [heading] Step 2 · The rule
+SAMPLE   Keep the parts of f above the x-axis; flip the parts below it upwards.
+SAMPLE   Where f crosses the x-axis, g just touches it — usually with a sharp corner.
+SAMPLE   g is never below the x-axis.
+SAMPLE [heading] Step 3 · Move each point
+SAMPLE   A → A′: it's below the x-axis, so flip it up (mirror image above the axis)
+SAMPLE   B → B′: it's below the x-axis, so flip it up (mirror image above the axis) — a peak of g
+SAMPLE   C → C′: stays where it is (f isn't negative there)
+SAMPLE   D → D′: stays where it is (f isn't negative there) — a peak of g
+SAMPLE   E → E′: stays where it is (f isn't negative there)
+SAMPLE [heading] Step 4 · Join the new points
+SAMPLE   A′ to B′: g rises — f is below the axis there: flipped, so the opposite way
+SAMPLE   B′ to C′: g falls — f is below the axis there: flipped, so the opposite way
+SAMPLE   C′ to D′: g rises — f is above the axis there: unchanged
+SAMPLE   D′ to E′: g falls — f is above the axis there: unchanged
+SAMPLE Keep the curve smooth between the points and copy how f bends. There's no need to find g's exact inflection points — the shape between the marked points is enough.
+SAMPLE ===== change formula g(x) = |f(x)|
+SAMPLE [heading] What you have
+SAMPLE   {f(x) = (x)/(((x)^(2) + 3))}
+SAMPLE [result] Task: g(x) = |f(x)|
+SAMPLE [heading] Step 1 · Mark the key points of f
+SAMPLE Put a letter on every point where something happens (they're marked on the graph below):
+SAMPLE   A — left end, below the x-axis  (−5, −0.18)
+SAMPLE   B — dip, below the x-axis  (−1.7, −0.289)
+SAMPLE   C — on the x-axis  (0, 0)
+SAMPLE   D — peak, above the x-axis  (1.7, 0.289)
+SAMPLE   E — right end, above the x-axis  (5, 0.18)
+SAMPLE [heading] Step 2 · The rule
+SAMPLE   Keep the parts of f above the x-axis; flip the parts below it upwards.
+SAMPLE   Where f crosses the x-axis, g just touches it — usually with a sharp corner.
+SAMPLE   g is never below the x-axis.
+SAMPLE [heading] Step 3 · Move each point
+SAMPLE   A → A′: it's below the x-axis, so flip it up (mirror image above the axis)  →  A′ = (−5, 0.18)
+SAMPLE   B → B′: it's below the x-axis, so flip it up (mirror image above the axis) — a peak of g  →  B′ = (−1.7, 0.289)
+SAMPLE   C → C′: stays where it is (f isn't negative there)  →  C′ = (0, 0)
+SAMPLE   D → D′: stays where it is (f isn't negative there) — a peak of g  →  D′ = (1.7, 0.289)
+SAMPLE   E → E′: stays where it is (f isn't negative there)  →  E′ = (5, 0.18)
+SAMPLE [heading] Step 4 · Join the new points
+SAMPLE   A′ to B′: g rises — f is below the axis there: flipped, so the opposite way
+SAMPLE   B′ to C′: g falls — f is below the axis there: flipped, so the opposite way
+SAMPLE   C′ to D′: g rises — f is above the axis there: unchanged
+SAMPLE   D′ to E′: g falls — f is above the axis there: unchanged
+SAMPLE Keep the curve smooth between the points and copy how f bends. There's no need to find g's exact inflection points — the shape between the marked points is enough.
+SAMPLE [heading] Check with the formula
+SAMPLE   {g(x) = abs((x)/(((x)^(2) + 3)))}
+SAMPLE escape (-(((x - 1))^(2)) - 3) [−2, 4] y[−13.8, 1.8] ext ["1:−3"]
+SAMPLE escape (-(((x + 1))^(2)) - 1) [−4, 1] y[−11.5, 1.5] ext ["−1:−1"]
+SAMPLE escape (sqrt(x) - 1) [0, 9] y[−1.45, 2.45] ext []
+SAMPLE escape 2*(x + 1)*(x - 3) [−2, 5] y[−12.8, 28.8] ext ["1:−8"]
+SAMPLE escape (sqrt((x + 3)) - 2) [−3, 6] y[−2.45, 1.45] ext []
+SAMPLE escape (1)/((x + 1)) [−5, 3] y[−1.43, 1.43] ext []
+SAMPLE escape (sqrt((x - 1)) - 1) [1, 10] y[−1.45, 2.45] ext []
+SAMPLE escape (exp(x) - 2) [−3, 2] y[−3.05, 6.49] ext []
+SAMPLE strictness precision:  traced 100%  up 8% 15%  up 15% 0%  up 25% 0%  squash 0.7 17%  squash 0.5 3%  sideways 4% 20%  sideways 8% 1%  sideways 12% 0%  flat peak 49%  bumpy 15%
+SAMPLE strictness standard:  traced 100%  up 8% 89%  up 15% 10%  up 25% 0%  squash 0.7 80%  squash 0.5 20%  sideways 4% 65%  sideways 8% 11%  sideways 12% 2%  flat peak 65%  bumpy 27%
+SAMPLE strictness proportions:  traced 100%  up 8% 90%  up 15% 30%  up 25% 4%  squash 0.7 92%  squash 0.5 54%  sideways 4% 73%  sideways 8% 22%  sideways 12% 7%  flat peak 79%  bumpy 26%
+SAMPLE strictness shape:  traced 100%  up 8% 100%  up 15% 98%  up 25% 80%  squash 0.7 100%  squash 0.5 100%  sideways 4% 78%  sideways 8% 33%  sideways 12% 13%  flat peak 80%  bumpy 28%
+◇ Test run started.
+↳ Testing Library Version: 1902
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.
