@@ -2,10 +2,12 @@ name: Build iPhone app
 
 on:
   push:
-    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs"]
+    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs", "ci-glance-logs"]
     paths-ignore:
       - "PushupArena/**"
       - ".github/workflows/pushup-arena.yml"
+      - "GlanceAndroid/**"
+      - ".github/workflows/glance-android.yml"
   workflow_dispatch: {}
 
 permissions:

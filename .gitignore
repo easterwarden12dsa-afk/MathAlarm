@@ -4,3 +4,8 @@ Payload/
 *.ipa
 .DS_Store
 .build/
+.gradle/
+GlanceAndroid/app/build/
+GlanceAndroid/build.log
+*.jks
+local.properties

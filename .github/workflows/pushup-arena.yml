@@ -2,7 +2,7 @@ name: Build Push-Up Arena
 
 on:
   push:
-    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs"]
+    branches-ignore: ["ci-logs", "ci-test-logs", "ci-pushup-logs", "ci-glance-logs"]
     paths:
       - "PushupArena/**"
       - ".github/workflows/pushup-arena.yml"
