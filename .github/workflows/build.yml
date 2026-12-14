@@ -2,7 +2,7 @@ name: Build app
 
 on:
   push:
-    branches: [main]
+    branches: [screen-helper]
   workflow_dispatch:
 
 permissions:
@@ -38,6 +38,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "build-${{ github.run_number }}" "ScreenHelper-${{ github.run_number }}.apk" \
+          gh release create "screen-helper-${{ github.run_number }}" "ScreenHelper-${{ github.run_number }}.apk" \
+            --target "${{ github.sha }}" --prerelease \
             --title "Screen Helper build ${{ github.run_number }}" \
             --notes "Built from ${{ github.sha }}"
