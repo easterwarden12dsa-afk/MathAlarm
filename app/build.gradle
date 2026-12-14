@@ -1,0 +1,46 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.screenhelper.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.screenhelper.app'
+        minSdk 30
+        targetSdk 35
+        versionCode Integer.parseInt(System.getenv('BUILD_NUMBER') ?: '1')
+        versionName "0.1." + (System.getenv('BUILD_NUMBER') ?: '1')
+    }
+
+    signingConfigs {
+        // A fixed key kept in the repository, so every new version installs over the old one.
+        fixed {
+            storeFile file('screenhelper.keystore')
+            storePassword 'screenhelper'
+            keyAlias 'screenhelper'
+            keyPassword 'screenhelper'
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.fixed
+        }
+        debug {
+            signingConfig signingConfigs.fixed
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
