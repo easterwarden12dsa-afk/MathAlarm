@@ -1,0 +1,2 @@
+850:warning: All interface orientations must be supported unless the app requires full screen. (in target 'MathAlarm' from project 'MathAlarm')
+856:** BUILD SUCCEEDED **
